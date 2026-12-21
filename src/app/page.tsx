@@ -1,0 +1,218 @@
+import Link from 'next/link';
+import type { Metadata } from 'next';
+import { categoriesInGroup, categoryPath, snapshot } from '@/lib/data';
+
+export const metadata: Metadata = {
+  title: '동네 한 바퀴 — 평택 AI 추천 원정대 | GenRank.com 2026-12-20 에디션',
+  description:
+    '평택에서 AI 6곳이 이번 주 이름을 언급한 가게를, 주말 3곳 미션으로 돌아보는 웹앱. 카페·맛집·미용실·헬스장 등 23개 업종, 미션 카드 69장. 출처: GenRank.com 2026-12-20 에디션.',
+  alternates: { canonical: '/' },
+};
+
+export default function HomePage() {
+  const { meta } = snapshot;
+  const totalCards = snapshot.categories.reduce((acc, c) => acc + c.places.length, 0);
+
+  return (
+    <>
+      <section className="hero">
+        <div className="wrap hero-grid">
+          <div className="hero-copy">
+            <p className="hero-kicker">
+              <span className="kicker-rule" aria-hidden="true" />
+              평택 · 주말 원정 수첩 · {meta.editionLabel}
+            </p>
+            <h1 className="hero-title">
+              평택에서 AI 6곳이
+              <br />
+              이번 주 <em>이름을 부른 가게</em>를,
+              <br />
+              주말 3곳 미션으로
+              <br />
+              돌아보세요.
+            </h1>
+            <p className="hero-lede">
+              금요일 밤 10시, 토요일 오전 10시. “이번 주말 동네에서 뭐 하지?” 싶을 때 여는 수첩이에요.
+              네이버 지도와 블로그를 한참 뒤지는 대신, AI 6곳이 이번 주 평택에서 이름을 언급한 곳 중
+              세 곳을 먼저 골라 드립니다. 지도로 찾아가 도장을 찍고, 세 곳을 다 돌면 완주 카드를 손에 쥐게 돼요.
+            </p>
+            <div className="hero-actions">
+              <Link href="/mission/" className="btn btn-primary btn-lg">
+                이번 주말 3곳 미션 만들기
+                <span aria-hidden="true"> →</span>
+              </Link>
+              <Link href="/stamps/" className="btn btn-ghost btn-lg">
+                내 도장 보기
+              </Link>
+            </div>
+            <dl className="hero-facts">
+              <div>
+                <dt>누가</dt>
+                <dd>주말에 평택 안에서 뭘 할지 고민하는 사람</dd>
+              </div>
+              <div>
+                <dt>언제</dt>
+                <dd>금요일 밤 · 토요일 오전, 집을 나서기 직전</dd>
+              </div>
+              <div>
+                <dt>무엇이 나아지나</dt>
+                <dd>검색으로 고르던 시간을, 3곳 코스 한 장으로</dd>
+              </div>
+            </dl>
+          </div>
+
+          <aside className="notebook" aria-label="이번 주 수첩 요약">
+            <div className="notebook-head">
+              <span className="notebook-label">제 {meta.edition} 에디션</span>
+              <span className="notebook-stamp">GenRank.com</span>
+            </div>
+            <p className="notebook-big">
+              이번 주 평택
+              <br />
+              미션 카드 <strong>{totalCards}</strong>장
+            </p>
+            <p className="notebook-sub">
+              {snapshot.categories.length}개 업종 × 상위 3곳 · 측정 주 {meta.edition}
+            </p>
+            <div className="notebook-panel">
+              <p className="notebook-panel-title">이번 주 질문에 답한 AI 6곳 (평택 지역 패널)</p>
+              <ul className="panel-list">
+                {meta.panel.map((m) => (
+                  <li key={m.modelId}>{m.label}</li>
+                ))}
+              </ul>
+            </div>
+            <p className="notebook-foot">
+              언급 수치는 최근 4주 창({meta.window?.from} ~ {meta.window?.to}) 기준.
+              <br />
+              자체 집계 순서이며 공식 순위는 GenRank.com에서 확인하세요.
+            </p>
+          </aside>
+        </div>
+      </section>
+
+      <section className="section howto">
+        <div className="wrap">
+          <p className="section-kicker">쓰는 법</p>
+          <h2 className="section-title">수첩 한 장으로 주말 한 바퀴</h2>
+          <ol className="howto-list">
+            <li>
+              <span className="howto-no">01</span>
+              <div>
+                <h3>누구와, 어떤 하루인지 고르기</h3>
+                <p>혼자·연인·친구·가족 중 하나와 테마를 고르면, AI가 언급한 가게 3곳으로 코스가 짜여요.</p>
+              </div>
+            </li>
+            <li>
+              <span className="howto-no">02</span>
+              <div>
+                <h3>지도로 열고, 가서 도장 찍기</h3>
+                <p>네이버지도·카카오맵으로 바로 길을 찾고, 다녀온 곳은 도장(선택: 사진·메모)을 남겨요.</p>
+              </div>
+            </li>
+            <li>
+              <span className="howto-no">03</span>
+              <div>
+                <h3>세 곳 완주, 카드로 간직하기</h3>
+                <p>3곳을 다 채우면 “이번 주말 평택 AI 원정대 완주 카드”를 PNG 이미지로 저장할 수 있어요.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <section className="section categories" id="categories">
+        <div className="wrap">
+          <p className="section-kicker">이번 주 업종</p>
+          <h2 className="section-title">평택 23개 업종, AI가 이번 주 이름을 부른 곳</h2>
+          <p className="section-lede">
+            업종을 누르면 이번 주 미션 카드 3장이 열립니다. 카드를 넘기면 각 가게를 언급한 AI 서비스,
+            지난주와 달라진 점, 함께 인용된 출처를 볼 수 있어요.
+          </p>
+
+          <div className="ledger-groups">
+            {meta.groups.map((group, gi) => {
+              const cats = categoriesInGroup(group.id);
+              if (cats.length === 0) return null;
+              return (
+                <section className="ledger-group" key={group.id} aria-labelledby={`group-${group.id}`}>
+                  <header className="ledger-head">
+                    <span className="ledger-part">Part {String(gi + 1).padStart(2, '0')}</span>
+                    <h3 id={`group-${group.id}`}>{group.name}</h3>
+                    <p>{group.line}</p>
+                  </header>
+                  <ul className="ledger">
+                    {cats.map((c) => {
+                      const top = c.places[0];
+                      return (
+                        <li key={c.key}>
+                          <Link href={categoryPath(c)} className="ledger-row">
+                            <span className="ledger-cat">
+                              {c.short}
+                              {!c.published ? <span className="tag tag-temp">임시 집계</span> : null}
+                            </span>
+                            <span className="ledger-leader" aria-hidden="true" />
+                            <span className="ledger-top">{top ? top.name : '준비 중'}</span>
+                            {top ? (
+                              <span className="ledger-ai" aria-label={`AI ${top.aiOutOf}곳 중 ${top.aiCount}곳 언급`}>
+                                AI {top.aiCount}/{top.aiOutOf}
+                              </span>
+                            ) : null}
+                            <span className="ledger-arrow" aria-hidden="true">
+                              →
+                            </span>
+                          </Link>
+                        </li>
+                      );
+                    })}
+                  </ul>
+                </section>
+              );
+            })}
+          </div>
+
+          <div className="section-cta">
+            <Link href="/mission/" className="btn btn-primary btn-lg">
+              이번 주말 3곳 미션 만들기 <span aria-hidden="true">→</span>
+            </Link>
+          </div>
+        </div>
+      </section>
+
+      <section className="section about">
+        <div className="wrap about-grid">
+          <div>
+            <p className="section-kicker">데이터는 어떻게 오나</p>
+            <h2 className="section-title">매주 같은 질문을 6곳의 AI에 묻고, 지역으로 정리한 결과</h2>
+          </div>
+          <div className="about-copy">
+            <p>
+              GenRank.com은 매주 AI 6곳(네이버 AI 브리핑 · GPT · Claude · 구글 AI 개요 · Gemini · 네이버 AI탭)에
+              “평택 카페 추천해 줘” 같은 같은 질문을 던지고, 답변에 이름이 나온 가게를 지역·업종별로 모읍니다.
+              동네 한 바퀴는 그 공개 API(GenRank API v2) 응답에서 평택({meta.edition} 에디션) 상위 3곳씩만 골라
+              미션 카드로 보여 줍니다.
+            </p>
+            <p>
+              이 화면의 순서는 공개된 응답을 자체 집계한 것이고, 화면의 숫자는 “AI 6곳 중 몇 곳이 이름을 불렀는가”예요.
+              품질이나 판매 순위가 아니며, 공식 순위는 업종 페이지에서 이어지는 GenRank.com에서 확인할 수 있습니다.
+            </p>
+            <ul className="about-points">
+              <li>
+                <span>지역</span> 평택시 23개 업종 · {meta.edition} 에디션 (측정 주)
+              </li>
+              <li>
+                <span>AI별 차이</span> 가게마다 “이 가게를 언급한 AI” 배지
+              </li>
+              <li>
+                <span>인용 출처</span> 그 답변이 함께 인용한 도메인
+              </li>
+              <li>
+                <span>주간 변화</span> 지난주와 이번 주, 언급한 AI 수 변화
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </>
+  );
+}

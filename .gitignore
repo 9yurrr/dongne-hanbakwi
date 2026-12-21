@@ -1,0 +1,18 @@
+# dependencies / build
+node_modules/
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+
+# secrets — API 키는 환경변수로만. 어떤 .env 파일도 커밋하지 않는다.
+.env
+.env.*
+!.env.example
+
+# GenRank 원본 API 응답 (지수 전체 재배포 금지 — 공개 스냅샷 data/pyeongtaek.json 만 저장소에 담는다)
+data/raw/
+
+# local / OS
+.DS_Store
+*.log

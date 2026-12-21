@@ -1,0 +1,24 @@
+{
+  "name": "dongne-hanbakwi",
+  "version": "0.1.0",
+  "private": true,
+  "description": "동네 한 바퀴 — AI 추천 원정대. 평택에서 AI 6곳이 이번 주 이름을 언급한 가게를 주말 3곳 미션으로 돌아보는 웹앱 (데이터 출처: GenRank.com)",
+  "license": "MIT",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "preview": "python3 -m http.server 4173 --directory out",
+    "fetch:data": "node scripts/fetch-region.mjs"
+  },
+  "dependencies": {
+    "next": "16.5.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "typescript": "^5.9.3"
+  }
+}

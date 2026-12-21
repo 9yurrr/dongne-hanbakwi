@@ -1,0 +1,4847 @@
+{
+  "meta": {
+    "schema": 1,
+    "region": {
+      "id": "719468c2-bf01-4e5b-b5eb-7b9c644dc9b7",
+      "slug": "gg-pyeongtaek",
+      "name": "평택시"
+    },
+    "edition": "2026-12-20",
+    "editionLabel": "2026-12-20 에디션",
+    "methodologyVersion": "7.2",
+    "window": {
+      "from": "2026-11-29",
+      "to": "2026-12-20"
+    },
+    "source": "GenRank.com",
+    "sourceLine": "출처: GenRank.com · 2026-12-20 에디션",
+    "disclaimer": "AI 추천은 품질·판매 순위가 아닙니다. 화면의 순서는 공개된 API 응답을 자체 집계한 것이며, 공식 순위는 GenRank.com에서 확인하세요.",
+    "generatedAt": "2026-12-21T06:49:17.774Z",
+    "panel": [
+      {
+        "modelId": "serpapi/naver-ai-overview",
+        "name": "Naver AI Briefing",
+        "label": "네이버 AI 브리핑",
+        "provider": "Naver",
+        "weight": 0.33
+      },
+      {
+        "modelId": "openai/gpt-6-luna",
+        "name": "GPT-6 Luna",
+        "label": "GPT",
+        "provider": "OpenAI",
+        "weight": 0.18
+      },
+      {
+        "modelId": "anthropic/claude-haiku-5.5",
+        "name": "Claude Haiku 5.5",
+        "label": "Claude",
+        "provider": "Anthropic",
+        "weight": 0.13
+      },
+      {
+        "modelId": "serpapi/google-ai-overview",
+        "name": "Google AI Overviews",
+        "label": "구글 AI 개요",
+        "provider": "Google",
+        "weight": 0.13
+      },
+      {
+        "modelId": "google/gemini-3.5-flash-lite",
+        "name": "Gemini 3.5 Flash-Lite",
+        "label": "Gemini",
+        "provider": "Google",
+        "weight": 0.12
+      },
+      {
+        "modelId": "serpapi/naver-ai-mode",
+        "name": "Naver AI Tab",
+        "label": "네이버 AI탭",
+        "provider": "Naver",
+        "weight": 0.11
+      }
+    ],
+    "groups": [
+      {
+        "id": "taste",
+        "name": "카페·맛집",
+        "line": "커피 한 잔, 그리고 한 끼"
+      },
+      {
+        "id": "beauty",
+        "name": "뷰티·관리",
+        "line": "주말에 몸과 머리를 정비하는 곳"
+      },
+      {
+        "id": "active",
+        "name": "건강·운동",
+        "line": "몸을 깨우고 컨디션을 챙기는 곳"
+      },
+      {
+        "id": "outing",
+        "name": "나들이·체험",
+        "line": "평택 밖으로 아닌 평택 안에서 노는 곳"
+      },
+      {
+        "id": "life",
+        "name": "생활",
+        "line": "주말에 끝내 두면 좋은 집안일·반려동물"
+      }
+    ],
+    "categories": [
+      {
+        "key": "places-cafes",
+        "name": "카페 및 베이커리",
+        "short": "카페·베이커리",
+        "group": "taste"
+      },
+      {
+        "key": "places-dining",
+        "name": "식당",
+        "short": "맛집·식당",
+        "group": "taste"
+      },
+      {
+        "key": "places-study-cafes",
+        "name": "스터디카페 및 독서실",
+        "short": "스터디카페",
+        "group": "taste"
+      },
+      {
+        "key": "services-beauty-hair",
+        "name": "미용실",
+        "short": "미용실",
+        "group": "beauty"
+      },
+      {
+        "key": "services-beauty-nails",
+        "name": "네일샵",
+        "short": "네일샵",
+        "group": "beauty"
+      },
+      {
+        "key": "services-beauty-skincare",
+        "name": "에스테틱 및 피부관리샵",
+        "short": "에스테틱·피부관리",
+        "group": "beauty"
+      },
+      {
+        "key": "services-beauty-spa",
+        "name": "스파 및 마사지",
+        "short": "스파·마사지",
+        "group": "beauty"
+      },
+      {
+        "key": "services-beauty-barber",
+        "name": "바버샵",
+        "short": "바버샵",
+        "group": "beauty"
+      },
+      {
+        "key": "services-fitness-gyms",
+        "name": "헬스장",
+        "short": "헬스장",
+        "group": "active"
+      },
+      {
+        "key": "services-fitness-yoga",
+        "name": "요가 및 필라테스 스튜디오",
+        "short": "요가·필라테스",
+        "group": "active"
+      },
+      {
+        "key": "services-fitness-pt",
+        "name": "PT 스튜디오",
+        "short": "PT 스튜디오",
+        "group": "active"
+      },
+      {
+        "key": "services-health-dental",
+        "name": "치과",
+        "short": "치과",
+        "group": "active"
+      },
+      {
+        "key": "services-health-oriental",
+        "name": "한의원",
+        "short": "한의원",
+        "group": "active"
+      },
+      {
+        "key": "services-health-dermatology",
+        "name": "피부과",
+        "short": "피부과",
+        "group": "active"
+      },
+      {
+        "key": "places-campsites",
+        "name": "캠핑장 및 글램핑",
+        "short": "캠핑장·글램핑",
+        "group": "outing"
+      },
+      {
+        "key": "places-golf-courses",
+        "name": "골프장",
+        "short": "골프장",
+        "group": "outing"
+      },
+      {
+        "key": "services-fitness-golf",
+        "name": "골프연습장 및 스크린골프",
+        "short": "스크린골프",
+        "group": "outing"
+      },
+      {
+        "key": "services-events-photography",
+        "name": "사진 스튜디오",
+        "short": "사진 스튜디오",
+        "group": "outing"
+      },
+      {
+        "key": "services-events-florists",
+        "name": "꽃집",
+        "short": "꽃집",
+        "group": "outing"
+      },
+      {
+        "key": "services-education-art",
+        "name": "미술학원",
+        "short": "미술학원",
+        "group": "outing"
+      },
+      {
+        "key": "services-pets-grooming",
+        "name": "반려동물 미용",
+        "short": "반려동물 미용",
+        "group": "life"
+      },
+      {
+        "key": "services-pets-vets",
+        "name": "동물병원",
+        "short": "동물병원",
+        "group": "life"
+      },
+      {
+        "key": "services-auto-wash",
+        "name": "세차 및 디테일링",
+        "short": "세차·디테일링",
+        "group": "life"
+      }
+    ],
+    "counts": {
+      "categories": 23,
+      "apiCallsThisRun": 0
+    },
+    "note": "공개 스냅샷에는 업종별 상위 3곳의 미션 카드 정보(언급 AI 배지·인용 출처 요약·주간 변화)만 담습니다. 지수 전체는 재배포하지 않습니다."
+  },
+  "categories": [
+    {
+      "key": "places-cafes",
+      "name": "카페 및 베이커리",
+      "short": "카페·베이커리",
+      "group": "taste",
+      "published": true,
+      "weeksMeasured": 4,
+      "question": {
+        "slug": "places-cafes--gg-pyeongtaek",
+        "text": "평택 카페 추천해 줘",
+        "url": "https://www.genrank.com/ko-kr/q/places-cafes--gg-pyeongtaek"
+      },
+      "genrankUrl": "https://www.genrank.com/ko-kr/c/places-cafes/r/gg-pyeongtaek",
+      "genrankCategoryUrl": "https://www.genrank.com/ko-kr/c/places-cafes",
+      "entityTotal": 76,
+      "answeredModels": 6,
+      "panelSize": 6,
+      "window": {
+        "from": "2026-11-29",
+        "to": "2026-12-20"
+      },
+      "places": [
+        {
+          "cardNo": 1,
+          "id": "ef873cd8-ae68-4841-a95d-6ac974a4cd9a",
+          "slug": "메인스트리트-gg-pyeongtaek",
+          "name": "메인스트리트",
+          "aiCount": 6,
+          "aiOutOf": 6,
+          "aiModels": [
+            {
+              "modelId": "google/gemini-3.5-flash-lite",
+              "label": "Gemini",
+              "mentions": 4,
+              "meanRank": 1
+            },
+            {
+              "modelId": "serpapi/google-ai-overview",
+              "label": "구글 AI 개요",
+              "mentions": 3,
+              "meanRank": 3.33
+            },
+            {
+              "modelId": "serpapi/naver-ai-overview",
+              "label": "네이버 AI 브리핑",
+              "mentions": 2,
+              "meanRank": 3.5
+            },
+            {
+              "modelId": "anthropic/claude-haiku-5.5",
+              "label": "Claude",
+              "mentions": 2,
+              "meanRank": 6.5
+            },
+            {
+              "modelId": "openai/gpt-6-luna",
+              "label": "GPT",
+              "mentions": 1,
+              "meanRank": 2
+            },
+            {
+              "modelId": "serpapi/naver-ai-mode",
+              "label": "네이버 AI탭",
+              "mentions": 1,
+              "meanRank": 6
+            }
+          ],
+          "mentions": 13,
+          "citations": [
+            {
+              "domain": "blog.naver.com",
+              "count": 6
+            },
+            {
+              "domain": "youtube.com",
+              "count": 3
+            },
+            {
+              "domain": "diningcode.com",
+              "count": 2
+            }
+          ],
+          "citedAnswers": 4,
+          "weekly": {
+            "available": true,
+            "latestWeek": "2026-12-20",
+            "prevWeek": "2026-12-13",
+            "latestAi": 4,
+            "prevAi": 4,
+            "delta": 0,
+            "summary": "지난주와 같은 4개 AI가 이번 주에도 언급"
+          },
+          "entityUrl": "https://www.genrank.com/ko-kr/e/%EB%A9%94%EC%9D%B8%EC%8A%A4%ED%8A%B8%EB%A6%AC%ED%8A%B8-gg-pyeongtaek",
+          "localUrl": "/r/gg-pyeongtaek/places-cafes/%EB%A9%94%EC%9D%B8%EC%8A%A4%ED%8A%B8%EB%A6%AC%ED%8A%B8-gg-pyeongtaek"
+        },
+        {
+          "cardNo": 2,
+          "id": "003e64b8-72dc-432f-8d49-208114ad4cee",
+          "slug": "호커스포커스로스터스-gg-pyeongtaek",
+          "name": "호커스포커스로스터스",
+          "aiCount": 5,
+          "aiOutOf": 6,
+          "aiModels": [
+            {
+              "modelId": "serpapi/naver-ai-mode",
+              "label": "네이버 AI탭",
+              "mentions": 4,
+              "meanRank": 4.75
+            },
+            {
+              "modelId": "google/gemini-3.5-flash-lite",
+              "label": "Gemini",
+              "mentions": 3,
+              "meanRank": 4.67
+            },
+            {
+              "modelId": "anthropic/claude-haiku-5.5",
+              "label": "Claude",
+              "mentions": 3,
+              "meanRank": 7
+            },
+            {
+              "modelId": "serpapi/google-ai-overview",
+              "label": "구글 AI 개요",
+              "mentions": 2,
+              "meanRank": 3.5
+            },
+            {
+              "modelId": "serpapi/naver-ai-overview",
+              "label": "네이버 AI 브리핑",
+              "mentions": 2,
+              "meanRank": 5
+            }
+          ],
+          "mentions": 14,
+          "citations": [
+            {
+              "domain": "m.place.naver.com",
+              "count": 10
+            },
+            {
+              "domain": "map.naver.com",
+              "count": 10
+            },
+            {
+              "domain": "blog.naver.com",
+              "count": 6
+            }
+          ],
+          "citedAnswers": 5,
+          "weekly": {
+            "available": true,
+            "latestWeek": "2026-12-20",
+            "prevWeek": "2026-12-13",
+            "latestAi": 5,
+            "prevAi": 3,
+            "delta": 2,
+            "summary": "지난주 3개 → 이번 주 5개 AI 언급 (▲2)"
+          },
+          "entityUrl": "https://www.genrank.com/ko-kr/e/%ED%98%B8%EC%BB%A4%EC%8A%A4%ED%8F%AC%EC%BB%A4%EC%8A%A4%EB%A1%9C%EC%8A%A4%ED%84%B0%EC%8A%A4-gg-pyeongtaek",
+          "localUrl": "/r/gg-pyeongtaek/places-cafes/%ED%98%B8%EC%BB%A4%EC%8A%A4%ED%8F%AC%EC%BB%A4%EC%8A%A4%EB%A1%9C%EC%8A%A4%ED%84%B0%EC%8A%A4-gg-pyeongtaek"
+        },
+        {
+          "cardNo": 3,
+          "id": "8f6702bd-22e4-4fba-b804-142206d7018a",
+          "slug": "토지-베이커리-브런치-카페-본점-gg-pyeongtaek",
+          "name": "토지 베이커리&브런치 카페 본점",
+          "aiCount": 3,
+          "aiOutOf": 6,
+          "aiModels": [
+            {
+              "modelId": "serpapi/google-ai-overview",
+              "label": "구글 AI 개요",
+              "mentions": 2,
+              "meanRank": 3
+            },
+            {
+              "modelId": "serpapi/naver-ai-overview",
+              "label": "네이버 AI 브리핑",
+              "mentions": 2,
+              "meanRank": 4.5
+            },
+            {
+              "modelId": "serpapi/naver-ai-mode",
+              "label": "네이버 AI탭",
+              "mentions": 2,
+              "meanRank": 5
+            }
+          ],
+          "mentions": 6,
+          "citations": [],
+          "citedAnswers": 0,
+          "weekly": {
+            "available": true,
+            "latestWeek": "2026-12-20",
+            "prevWeek": "2026-12-13",
+            "latestAi": 0,
+            "prevAi": 2,
+            "delta": -2,
+            "summary": "이번 주 응답에선 안 보여요 · 지난주 2개 AI가 언급"
+          },
+          "entityUrl": "https://www.genrank.com/ko-kr/e/%ED%86%A0%EC%A7%80-%EB%B2%A0%EC%9D%B4%EC%BB%A4%EB%A6%AC-%EB%B8%8C%EB%9F%B0%EC%B9%98-%EC%B9%B4%ED%8E%98-%EB%B3%B8%EC%A0%90-gg-pyeongtaek",
+          "localUrl": "/r/gg-pyeongtaek/places-cafes/%ED%86%A0%EC%A7%80-%EB%B2%A0%EC%9D%B4%EC%BB%A4%EB%A6%AC-%EB%B8%8C%EB%9F%B0%EC%B9%98-%EC%B9%B4%ED%8E%98-%EB%B3%B8%EC%A0%90-gg-pyeongtaek"
+        }
+      ]
+    },
+    {
+      "key": "places-dining",
+      "name": "식당",
+      "short": "맛집·식당",
+      "group": "taste",
+      "published": false,
+      "weeksMeasured": 3,
+      "question": {
+        "slug": "places-dining--gg-pyeongtaek",
+        "text": "평택 맛집 추천해 줘",
+        "url": "https://www.genrank.com/ko-kr/q/places-dining--gg-pyeongtaek"
+      },
+      "genrankUrl": "https://www.genrank.com/ko-kr/c/places-dining/r/gg-pyeongtaek",
+      "genrankCategoryUrl": "https://www.genrank.com/ko-kr/c/places-dining",
+      "entityTotal": 105,
+      "answeredModels": 6,
+      "panelSize": 6,
+      "window": {
+        "from": "2026-11-29",
+        "to": "2026-12-20"
+      },
+      "places": [
+        {
+          "cardNo": 1,
+          "id": "64e15162-62b3-4a25-bba4-d88d59b38cdb",
+          "slug": "김네집-gg-pyeongtaek",
+          "name": "김네집",
+          "aiCount": 5,
+          "aiOutOf": 6,
+          "aiModels": [
+            {
+              "modelId": "openai/gpt-6-luna",
+              "label": "GPT",
+              "mentions": 3,
+              "meanRank": 1
+            },
+            {
+              "modelId": "google/gemini-3.5-flash-lite",
+              "label": "Gemini",
+              "mentions": 3,
+              "meanRank": 1.67
+            },
+            {
+              "modelId": "serpapi/google-ai-overview",
+              "label": "구글 AI 개요",
+              "mentions": 3,
+              "meanRank": 2.33
+            },
+            {
+              "modelId": "anthropic/claude-haiku-5.5",
+              "label": "Claude",
+              "mentions": 3,
+              "meanRank": 9
+            },
+            {
+              "modelId": "serpapi/naver-ai-overview",
+              "label": "네이버 AI 브리핑",
+              "mentions": 2,
+              "meanRank": 4
+            }
+          ],
+          "mentions": 14,
+          "citations": [
+            {
+              "domain": "blog.naver.com",
+              "count": 5
+            },
+            {
+              "domain": "pttimes.com",
+              "count": 4
+            },
+            {
+              "domain": "kr.trip.com",
+              "count": 3
+            }
+          ],
+          "citedAnswers": 5,
+          "weekly": {
+            "available": true,
+            "latestWeek": "2026-12-20",
+            "prevWeek": "2026-12-13",
+            "latestAi": 5,
+            "prevAi": 4,
+            "delta": 1,
+            "summary": "지난주 4개 → 이번 주 5개 AI 언급 (▲1)"
+          },
+          "entityUrl": "https://www.genrank.com/ko-kr/e/%EA%B9%80%EB%84%A4%EC%A7%91-gg-pyeongtaek",
+          "localUrl": "/r/gg-pyeongtaek/places-dining/%EA%B9%80%EB%84%A4%EC%A7%91-gg-pyeongtaek"
+        },
+        {
+          "cardNo": 2,
+          "id": "6e86cd41-6c54-47a3-bac5-f176ed34987e",
+          "slug": "파주옥-gg-pyeongtaek",
+          "name": "파주옥",
+          "aiCount": 4,
+          "aiOutOf": 6,
+          "aiModels": [
+            {
+              "modelId": "serpapi/google-ai-overview",
+              "label": "구글 AI 개요",
+              "mentions": 3,
+              "meanRank": 2.33
+            },
+            {
+              "modelId": "google/gemini-3.5-flash-lite",
+              "label": "Gemini",
+              "mentions": 2,
+              "meanRank": 3
+            },
+            {
+              "modelId": "anthropic/claude-haiku-5.5",
+              "label": "Claude",
+              "mentions": 2,
+              "meanRank": 6
+            },
+            {
+              "modelId": "openai/gpt-6-luna",
+              "label": "GPT",
+              "mentions": 1,
+              "meanRank": 3
+            }
+          ],
+          "mentions": 8,
+          "citations": [
+            {
+              "domain": "diningcode.com",
+              "count": 1
+            },
+            {
+              "domain": "m.blog.naver.com",
+              "count": 1
+            },
+            {
+              "domain": "pttimes.com",
+              "count": 1
+            }
+          ],
+          "citedAnswers": 1,
+          "weekly": {
+            "available": true,
+            "latestWeek": "2026-12-20",
+            "prevWeek": "2026-12-13",
+            "latestAi": 1,
+            "prevAi": 4,
+            "delta": -3,
+            "summary": "지난주 4개 → 이번 주 1개 AI 언급 (▼3)"
+          },
+          "entityUrl": "https://www.genrank.com/ko-kr/e/%ED%8C%8C%EC%A3%BC%EC%98%A5-gg-pyeongtaek",
+          "localUrl": "/r/gg-pyeongtaek/places-dining/%ED%8C%8C%EC%A3%BC%EC%98%A5-gg-pyeongtaek"
+        },
+        {
+          "cardNo": 3,
+          "id": "4d76af4d-5e3c-4c70-a09f-d12f2bea1340",
+          "slug": "최네집부대찌개-본점-gg-pyeongtaek",
+          "name": "최네집부대찌개 본점",
+          "aiCount": 4,
+          "aiOutOf": 6,
+          "aiModels": [
+            {
+              "modelId": "google/gemini-3.5-flash-lite",
+              "label": "Gemini",
+              "mentions": 3,
+              "meanRank": 1.33
+            },
+            {
+              "modelId": "serpapi/google-ai-overview",
+              "label": "구글 AI 개요",
+              "mentions": 1,
+              "meanRank": 1
+            },
+            {
+              "modelId": "anthropic/claude-haiku-5.5",
+              "label": "Claude",
+              "mentions": 1,
+              "meanRank": 2
+            },
+            {
+              "modelId": "serpapi/naver-ai-overview",
+              "label": "네이버 AI 브리핑",
+              "mentions": 1,
+              "meanRank": 9
+            }
+          ],
+          "mentions": 6,
+          "citations": [
+            {
+              "domain": "blog.naver.com",
+              "count": 5
+            },
+            {
+              "domain": "kr.trip.com",
+              "count": 2
+            },
+            {
+              "domain": "pttimes.com",
+              "count": 2
+            }
+          ],
+          "citedAnswers": 3,
+          "weekly": {
+            "available": true,
+            "latestWeek": "2026-12-20",
+            "prevWeek": "2026-12-13",
+            "latestAi": 3,
+            "prevAi": 1,
+            "delta": 2,
+            "summary": "지난주 1개 → 이번 주 3개 AI 언급 (▲2)"
+          },
+          "entityUrl": "https://www.genrank.com/ko-kr/e/%EC%B5%9C%EB%84%A4%EC%A7%91%EB%B6%80%EB%8C%80%EC%B0%8C%EA%B0%9C-%EB%B3%B8%EC%A0%90-gg-pyeongtaek",
+          "localUrl": "/r/gg-pyeongtaek/places-dining/%EC%B5%9C%EB%84%A4%EC%A7%91%EB%B6%80%EB%8C%80%EC%B0%8C%EA%B0%9C-%EB%B3%B8%EC%A0%90-gg-pyeongtaek"
+        }
+      ]
+    },
+    {
+      "key": "places-study-cafes",
+      "name": "스터디카페 및 독서실",
+      "short": "스터디카페",
+      "group": "taste",
+      "published": true,
+      "weeksMeasured": 4,
+      "question": {
+        "slug": "places-study-cafes--gg-pyeongtaek",
+        "text": "평택 스터디카페 추천해 줘",
+        "url": "https://www.genrank.com/ko-kr/q/places-study-cafes--gg-pyeongtaek"
+      },
+      "genrankUrl": "https://www.genrank.com/ko-kr/c/places-study-cafes/r/gg-pyeongtaek",
+      "genrankCategoryUrl": "https://www.genrank.com/ko-kr/c/places-study-cafes",
+      "entityTotal": 62,
+      "answeredModels": 6,
+      "panelSize": 6,
+      "window": {
+        "from": "2026-11-29",
+        "to": "2026-12-20"
+      },
+      "places": [
+        {
+          "cardNo": 1,
+          "id": "4081b00f-e85a-46c9-a612-4d17a2e1e7be",
+          "slug": "디딤스터디카페-평택비전센터-gg-pyeongtaek",
+          "name": "디딤스터디카페 평택비전센터",
+          "aiCount": 4,
+          "aiOutOf": 6,
+          "aiModels": [
+            {
+              "modelId": "serpapi/naver-ai-overview",
+              "label": "네이버 AI 브리핑",
+              "mentions": 4,
+              "meanRank": 2
+            },
+            {
+              "modelId": "serpapi/naver-ai-mode",
+              "label": "네이버 AI탭",
+              "mentions": 3,
+              "meanRank": 1.67
+            },
+            {
+              "modelId": "google/gemini-3.5-flash-lite",
+              "label": "Gemini",
+              "mentions": 1,
+              "meanRank": 1
+            },
+            {
+              "modelId": "openai/gpt-6-luna",
+              "label": "GPT",
+              "mentions": 1,
+              "meanRank": 1
+            }
+          ],
+          "mentions": 9,
+          "citations": [
+            {
+              "domain": "m.place.naver.com",
+              "count": 10
+            },
+            {
+              "domain": "map.naver.com",
+              "count": 10
+            },
+            {
+              "domain": "blog.naver.com",
+              "count": 3
+            }
+          ],
+          "citedAnswers": 2,
+          "weekly": {
+            "available": true,
+            "latestWeek": "2026-12-20",
+            "prevWeek": "2026-12-13",
+            "latestAi": 2,
+            "prevAi": 3,
+            "delta": -1,
+            "summary": "지난주 3개 → 이번 주 2개 AI 언급 (▼1)"
+          },
+          "entityUrl": "https://www.genrank.com/ko-kr/e/%EB%94%94%EB%94%A4%EC%8A%A4%ED%84%B0%EB%94%94%EC%B9%B4%ED%8E%98-%ED%8F%89%ED%83%9D%EB%B9%84%EC%A0%84%EC%84%BC%ED%84%B0-gg-pyeongtaek",
+          "localUrl": "/r/gg-pyeongtaek/places-study-cafes/%EB%94%94%EB%94%A4%EC%8A%A4%ED%84%B0%EB%94%94%EC%B9%B4%ED%8E%98-%ED%8F%89%ED%83%9D%EB%B9%84%EC%A0%84%EC%84%BC%ED%84%B0-gg-pyeongtaek"
+        },
+        {
+          "cardNo": 2,
+          "id": "2f54752d-4f5f-4711-a070-c1fc20531354",
+          "slug": "카공24-평택소사벌점-gg-pyeongtaek",
+          "name": "카공24 평택소사벌점",
+          "aiCount": 3,
+          "aiOutOf": 6,
+          "aiModels": [
+            {
+              "modelId": "serpapi/naver-ai-mode",
+              "label": "네이버 AI탭",
+              "mentions": 4,
+              "meanRank": 4.5
+            },
+            {
+              "modelId": "openai/gpt-6-luna",
+              "label": "GPT",
+              "mentions": 3,
+              "meanRank": 1.67
+            },
+            {
+              "modelId": "serpapi/naver-ai-overview",
+              "label": "네이버 AI 브리핑",
+              "mentions": 3,
+              "meanRank": 2.67
+            }
+          ],
+          "mentions": 10,
+          "citations": [
+            {
+              "domain": "m.place.naver.com",
+              "count": 10
+            },
+            {
+              "domain": "map.naver.com",
+              "count": 10
+            },
+            {
+              "domain": "blog.naver.com",
+              "count": 3
+            }
+          ],
+          "citedAnswers": 2,
+          "weekly": {
+            "available": true,
+            "latestWeek": "2026-12-20",
+            "prevWeek": "2026-12-13",
+            "latestAi": 2,
+            "prevAi": 3,
+            "delta": -1,
+            "summary": "지난주 3개 → 이번 주 2개 AI 언급 (▼1)"
+          },
+          "entityUrl": "https://www.genrank.com/ko-kr/e/%EC%B9%B4%EA%B3%B524-%ED%8F%89%ED%83%9D%EC%86%8C%EC%82%AC%EB%B2%8C%EC%A0%90-gg-pyeongtaek",
+          "localUrl": "/r/gg-pyeongtaek/places-study-cafes/%EC%B9%B4%EA%B3%B524-%ED%8F%89%ED%83%9D%EC%86%8C%EC%82%AC%EB%B2%8C%EC%A0%90-gg-pyeongtaek"
+        },
+        {
+          "cardNo": 3,
+          "id": "5dcb8e84-6030-40f1-a9dc-bcd3c41fa65b",
+          "slug": "블루문-스터디카페-비전점-gg-pyeongtaek",
+          "name": "블루문 스터디카페 비전점",
+          "aiCount": 1,
+          "aiOutOf": 6,
+          "aiModels": [
+            {
+              "modelId": "serpapi/naver-ai-overview",
+              "label": "네이버 AI 브리핑",
+              "mentions": 4,
+              "meanRank": 2
+            }
+          ],
+          "mentions": 4,
+          "citations": [
+            {
+              "domain": "blog.naver.com",
+              "count": 3
+            },
+            {
+              "domain": "dineroinfo.com",
+              "count": 1
+            },
+            {
+              "domain": "genrank.com",
+              "count": 1
+            }
+          ],
+          "citedAnswers": 1,
+          "weekly": {
+            "available": true,
+            "latestWeek": "2026-12-20",
+            "prevWeek": "2026-12-13",
+            "latestAi": 1,
+            "prevAi": 1,
+            "delta": 0,
+            "summary": "지난주와 같은 1개 AI가 이번 주에도 언급"
+          },
+          "entityUrl": "https://www.genrank.com/ko-kr/e/%EB%B8%94%EB%A3%A8%EB%AC%B8-%EC%8A%A4%ED%84%B0%EB%94%94%EC%B9%B4%ED%8E%98-%EB%B9%84%EC%A0%84%EC%A0%90-gg-pyeongtaek",
+          "localUrl": "/r/gg-pyeongtaek/places-study-cafes/%EB%B8%94%EB%A3%A8%EB%AC%B8-%EC%8A%A4%ED%84%B0%EB%94%94%EC%B9%B4%ED%8E%98-%EB%B9%84%EC%A0%84%EC%A0%90-gg-pyeongtaek"
+        }
+      ]
+    },
+    {
+      "key": "services-beauty-hair",
+      "name": "미용실",
+      "short": "미용실",
+      "group": "beauty",
+      "published": true,
+      "weeksMeasured": 4,
+      "question": {
+        "slug": "services-beauty-hair--gg-pyeongtaek",
+        "text": "평택 미용실 추천해 줘",
+        "url": "https://www.genrank.com/ko-kr/q/services-beauty-hair--gg-pyeongtaek"
+      },
+      "genrankUrl": "https://www.genrank.com/ko-kr/c/services-beauty-hair/r/gg-pyeongtaek",
+      "genrankCategoryUrl": "https://www.genrank.com/ko-kr/c/services-beauty-hair",
+      "entityTotal": 77,
+      "answeredModels": 6,
+      "panelSize": 6,
+      "window": {
+        "from": "2026-11-29",
+        "to": "2026-12-20"
+      },
+      "places": [
+        {
+          "cardNo": 1,
+          "id": "cd1268d3-335e-449f-a335-1bd41c9604a8",
+          "slug": "해피온-헤어살롱-gg-pyeongtaek",
+          "name": "해피온 헤어살롱",
+          "aiCount": 1,
+          "aiOutOf": 6,
+          "aiModels": [
+            {
+              "modelId": "serpapi/naver-ai-overview",
+              "label": "네이버 AI 브리핑",
+              "mentions": 4,
+              "meanRank": 3.5
+            }
+          ],
+          "mentions": 4,
+          "citations": [
+            {
+              "domain": "genrank.com",
+              "count": 1
+            },
+            {
+              "domain": "infomustseenow.com",
+              "count": 1
+            },
+            {
+              "domain": "mihairgg2.xn--hu5b25br5l.com",
+              "count": 1
+            }
+          ],
+          "citedAnswers": 1,
+          "weekly": {
+            "available": true,
+            "latestWeek": "2026-12-20",
+            "prevWeek": "2026-12-13",
+            "latestAi": 1,
+            "prevAi": 1,
+            "delta": 0,
+            "summary": "지난주와 같은 1개 AI가 이번 주에도 언급"
+          },
+          "entityUrl": "https://www.genrank.com/ko-kr/e/%ED%95%B4%ED%94%BC%EC%98%A8-%ED%97%A4%EC%96%B4%EC%82%B4%EB%A1%B1-gg-pyeongtaek",
+          "localUrl": "/r/gg-pyeongtaek/services-beauty-hair/%ED%95%B4%ED%94%BC%EC%98%A8-%ED%97%A4%EC%96%B4%EC%82%B4%EB%A1%B1-gg-pyeongtaek"
+        },
+        {
+          "cardNo": 2,
+          "id": "f496f505-cbfc-411d-b899-679d4b917e8c",
+          "slug": "찰스리헤어테크-평택역점-gg-pyeongtaek",
+          "name": "찰스리헤어테크 평택역점",
+          "aiCount": 3,
+          "aiOutOf": 6,
+          "aiModels": [
+            {
+              "modelId": "google/gemini-3.5-flash-lite",
+              "label": "Gemini",
+              "mentions": 4,
+              "meanRank": 1.75
+            },
+            {
+              "modelId": "openai/gpt-6-luna",
+              "label": "GPT",
+              "mentions": 3,
+              "meanRank": 2.67
+            },
+            {
+              "modelId": "serpapi/naver-ai-mode",
+              "label": "네이버 AI탭",
+              "mentions": 1,
+              "meanRank": 7
+            }
+          ],
+          "mentions": 8,
+          "citations": [
+            {
+              "domain": "mamedene.com",
+              "count": 4
+            },
+            {
+              "domain": "daejeon.ferrorium.com",
+              "count": 3
+            },
+            {
+              "domain": "youtube.com",
+              "count": 1
+            }
+          ],
+          "citedAnswers": 2,
+          "weekly": {
+            "available": true,
+            "latestWeek": "2026-12-20",
+            "prevWeek": "2026-12-13",
+            "latestAi": 2,
+            "prevAi": 2,
+            "delta": 0,
+            "summary": "지난주와 같은 2개 AI가 이번 주에도 언급"
+          },
+          "entityUrl": "https://www.genrank.com/ko-kr/e/%EC%B0%B0%EC%8A%A4%EB%A6%AC%ED%97%A4%EC%96%B4%ED%85%8C%ED%81%AC-%ED%8F%89%ED%83%9D%EC%97%AD%EC%A0%90-gg-pyeongtaek",
+          "localUrl": "/r/gg-pyeongtaek/services-beauty-hair/%EC%B0%B0%EC%8A%A4%EB%A6%AC%ED%97%A4%EC%96%B4%ED%85%8C%ED%81%AC-%ED%8F%89%ED%83%9D%EC%97%AD%EC%A0%90-gg-pyeongtaek"
+        },
+        {
+          "cardNo": 3,
+          "id": "ff437d23-9eb9-40ba-a19b-aaff15a905c9",
+          "slug": "리안헤어-평택역점-gg-pyeongtaek",
+          "name": "리안헤어 평택역점",
+          "aiCount": 2,
+          "aiOutOf": 6,
+          "aiModels": [
+            {
+              "modelId": "google/gemini-3.5-flash-lite",
+              "label": "Gemini",
+              "mentions": 4,
+              "meanRank": 1.75
+            },
+            {
+              "modelId": "serpapi/google-ai-overview",
+              "label": "구글 AI 개요",
+              "mentions": 4,
+              "meanRank": 2.25
+            }
+          ],
+          "mentions": 8,
+          "citations": [
+            {
+              "domain": "mamedene.com",
+              "count": 3
+            },
+            {
+              "domain": "blog.naver.com",
+              "count": 2
+            },
+            {
+              "domain": "m.blog.naver.com",
+              "count": 1
+            }
+          ],
+          "citedAnswers": 2,
+          "weekly": {
+            "available": true,
+            "latestWeek": "2026-12-20",
+            "prevWeek": "2026-12-13",
+            "latestAi": 2,
+            "prevAi": 2,
+            "delta": 0,
+            "summary": "지난주와 같은 2개 AI가 이번 주에도 언급"
+          },
+          "entityUrl": "https://www.genrank.com/ko-kr/e/%EB%A6%AC%EC%95%88%ED%97%A4%EC%96%B4-%ED%8F%89%ED%83%9D%EC%97%AD%EC%A0%90-gg-pyeongtaek",
+          "localUrl": "/r/gg-pyeongtaek/services-beauty-hair/%EB%A6%AC%EC%95%88%ED%97%A4%EC%96%B4-%ED%8F%89%ED%83%9D%EC%97%AD%EC%A0%90-gg-pyeongtaek"
+        }
+      ]
+    },
+    {
+      "key": "services-beauty-nails",
+      "name": "네일샵",
+      "short": "네일샵",
+      "group": "beauty",
+      "published": true,
+      "weeksMeasured": 4,
+      "question": {
+        "slug": "services-beauty-nails--gg-pyeongtaek",
+        "text": "평택 네일샵 추천해 줘",
+        "url": "https://www.genrank.com/ko-kr/q/services-beauty-nails--gg-pyeongtaek"
+      },
+      "genrankUrl": "https://www.genrank.com/ko-kr/c/services-beauty-nails/r/gg-pyeongtaek",
+      "genrankCategoryUrl": "https://www.genrank.com/ko-kr/c/services-beauty-nails",
+      "entityTotal": 91,
+      "answeredModels": 6,
+      "panelSize": 6,
+      "window": {
+        "from": "2026-11-29",
+        "to": "2026-12-20"
+      },
+      "places": [
+        {
+          "cardNo": 1,
+          "id": "51430456-b988-4ce2-984a-fad8dd54bb4f",
+          "slug": "유리네일-gg-pyeongtaek",
+          "name": "유리네일",
+          "aiCount": 2,
+          "aiOutOf": 6,
+          "aiModels": [
+            {
+              "modelId": "serpapi/naver-ai-overview",
+              "label": "네이버 AI 브리핑",
+              "mentions": 4,
+              "meanRank": 1
+            },
+            {
+              "modelId": "serpapi/google-ai-overview",
+              "label": "구글 AI 개요",
+              "mentions": 2,
+              "meanRank": 4
+            }
+          ],
+          "mentions": 6,
+          "citations": [
+            {
+              "domain": "blog.naver.com",
+              "count": 9
+            },
+            {
+              "domain": "cafe.naver.com",
+              "count": 1
+            }
+          ],
+          "citedAnswers": 1,
+          "weekly": {
+            "available": true,
+            "latestWeek": "2026-12-20",
+            "prevWeek": "2026-12-13",
+            "latestAi": 1,
+            "prevAi": 1,
+            "delta": 0,
+            "summary": "지난주와 같은 1개 AI가 이번 주에도 언급"
+          },
+          "entityUrl": "https://www.genrank.com/ko-kr/e/%EC%9C%A0%EB%A6%AC%EB%84%A4%EC%9D%BC-gg-pyeongtaek",
+          "localUrl": "/r/gg-pyeongtaek/services-beauty-nails/%EC%9C%A0%EB%A6%AC%EB%84%A4%EC%9D%BC-gg-pyeongtaek"
+        },
+        {
+          "cardNo": 2,
+          "id": "53095992-1ccb-4eda-8d65-c67f0827ee10",
+          "slug": "네일삼구-gg-pyeongtaek",
+          "name": "네일삼구",
+          "aiCount": 4,
+          "aiOutOf": 6,
+          "aiModels": [
+            {
+              "modelId": "openai/gpt-6-luna",
+              "label": "GPT",
+              "mentions": 3,
+              "meanRank": 2
+            },
+            {
+              "modelId": "serpapi/google-ai-overview",
+              "label": "구글 AI 개요",
+              "mentions": 2,
+              "meanRank": 1.5
+            },
+            {
+              "modelId": "anthropic/claude-haiku-5.5",
+              "label": "Claude",
+              "mentions": 2,
+              "meanRank": 2
+            },
+            {
+              "modelId": "serpapi/naver-ai-overview",
+              "label": "네이버 AI 브리핑",
+              "mentions": 1,
+              "meanRank": 5
+            }
+          ],
+          "mentions": 8,
+          "citations": [],
+          "citedAnswers": 1,
+          "weekly": {
+            "available": true,
+            "latestWeek": "2026-12-20",
+            "prevWeek": "2026-12-13",
+            "latestAi": 1,
+            "prevAi": 3,
+            "delta": -2,
+            "summary": "지난주 3개 → 이번 주 1개 AI 언급 (▼2)"
+          },
+          "entityUrl": "https://www.genrank.com/ko-kr/e/%EB%84%A4%EC%9D%BC%EC%82%BC%EA%B5%AC-gg-pyeongtaek",
+          "localUrl": "/r/gg-pyeongtaek/services-beauty-nails/%EB%84%A4%EC%9D%BC%EC%82%BC%EA%B5%AC-gg-pyeongtaek"
+        },
+        {
+          "cardNo": 3,
+          "id": "6e4ebedd-737a-407f-8ec9-82cc30132e41",
+          "slug": "포쉬네일-ak평택점-gg-pyeongtaek",
+          "name": "포쉬네일 AK평택점",
+          "aiCount": 4,
+          "aiOutOf": 6,
+          "aiModels": [
+            {
+              "modelId": "google/gemini-3.5-flash-lite",
+              "label": "Gemini",
+              "mentions": 2,
+              "meanRank": 1
+            },
+            {
+              "modelId": "serpapi/google-ai-overview",
+              "label": "구글 AI 개요",
+              "mentions": 2,
+              "meanRank": 3
+            },
+            {
+              "modelId": "openai/gpt-6-luna",
+              "label": "GPT",
+              "mentions": 2,
+              "meanRank": 3.5
+            },
+            {
+              "modelId": "serpapi/naver-ai-overview",
+              "label": "네이버 AI 브리핑",
+              "mentions": 1,
+              "meanRank": 3
+            }
+          ],
+          "mentions": 7,
+          "citations": [
+            {
+              "domain": "blog.naver.com",
+              "count": 9
+            },
+            {
+              "domain": "cafe.naver.com",
+              "count": 1
+            }
+          ],
+          "citedAnswers": 1,
+          "weekly": {
+            "available": true,
+            "latestWeek": "2026-12-20",
+            "prevWeek": "2026-12-13",
+            "latestAi": 1,
+            "prevAi": 1,
+            "delta": 0,
+            "summary": "지난주와 같은 1개 AI가 이번 주에도 언급"
+          },
+          "entityUrl": "https://www.genrank.com/ko-kr/e/%ED%8F%AC%EC%89%AC%EB%84%A4%EC%9D%BC-ak%ED%8F%89%ED%83%9D%EC%A0%90-gg-pyeongtaek",
+          "localUrl": "/r/gg-pyeongtaek/services-beauty-nails/%ED%8F%AC%EC%89%AC%EB%84%A4%EC%9D%BC-ak%ED%8F%89%ED%83%9D%EC%A0%90-gg-pyeongtaek"
+        }
+      ]
+    },
+    {
+      "key": "services-beauty-skincare",
+      "name": "에스테틱 및 피부관리샵",
+      "short": "에스테틱·피부관리",
+      "group": "beauty",
+      "published": true,
+      "weeksMeasured": 4,
+      "question": {
+        "slug": "services-beauty-skincare--gg-pyeongtaek",
+        "text": "평택 피부관리실 추천해 줘",
+        "url": "https://www.genrank.com/ko-kr/q/services-beauty-skincare--gg-pyeongtaek"
+      },
+      "genrankUrl": "https://www.genrank.com/ko-kr/c/services-beauty-skincare/r/gg-pyeongtaek",
+      "genrankCategoryUrl": "https://www.genrank.com/ko-kr/c/services-beauty-skincare",
+      "entityTotal": 79,
+      "answeredModels": 6,
+      "panelSize": 6,
+      "window": {
+        "from": "2026-11-29",
+        "to": "2026-12-20"
+      },
+      "places": [
+        {
+          "cardNo": 1,
+          "id": "13364d71-97dd-4454-968a-e893fad28831",
+          "slug": "더마인-에스테틱-gg-pyeongtaek",
+          "name": "더마인 에스테틱",
+          "aiCount": 2,
+          "aiOutOf": 6,
+          "aiModels": [
+            {
+              "modelId": "openai/gpt-6-luna",
+              "label": "GPT",
+              "mentions": 3,
+              "meanRank": 3
+            },
+            {
+              "modelId": "serpapi/naver-ai-overview",
+              "label": "네이버 AI 브리핑",
+              "mentions": 3,
+              "meanRank": 3.33
+            }
+          ],
+          "mentions": 6,
+          "citations": [
+            {
+              "domain": "blog.naver.com",
+              "count": 7
+            },
+            {
+              "domain": "daangn.com",
+              "count": 4
+            }
+          ],
+          "citedAnswers": 2,
+          "weekly": {
+            "available": true,
+            "latestWeek": "2026-12-20",
+            "prevWeek": "2026-12-13",
+            "latestAi": 2,
+            "prevAi": 2,
+            "delta": 0,
+            "summary": "지난주와 같은 2개 AI가 이번 주에도 언급"
+          },
+          "entityUrl": "https://www.genrank.com/ko-kr/e/%EB%8D%94%EB%A7%88%EC%9D%B8-%EC%97%90%EC%8A%A4%ED%85%8C%ED%8B%B1-gg-pyeongtaek",
+          "localUrl": "/r/gg-pyeongtaek/services-beauty-skincare/%EB%8D%94%EB%A7%88%EC%9D%B8-%EC%97%90%EC%8A%A4%ED%85%8C%ED%8B%B1-gg-pyeongtaek"
+        },
+        {
+          "cardNo": 2,
+          "id": "208423a9-3a7c-4ac0-9413-9bd6c1d43ebc",
+          "slug": "에멜리아-gg-pyeongtaek",
+          "name": "에멜리아",
+          "aiCount": 2,
+          "aiOutOf": 6,
+          "aiModels": [
+            {
+              "modelId": "serpapi/naver-ai-overview",
+              "label": "네이버 AI 브리핑",
+              "mentions": 3,
+              "meanRank": 1.33
+            },
+            {
+              "modelId": "serpapi/google-ai-overview",
+              "label": "구글 AI 개요",
+              "mentions": 2,
+              "meanRank": 7
+            }
+          ],
+          "mentions": 5,
+          "citations": [
+            {
+              "domain": "blog.naver.com",
+              "count": 11
+            },
+            {
+              "domain": "m.blog.naver.com",
+              "count": 6
+            }
+          ],
+          "citedAnswers": 2,
+          "weekly": {
+            "available": true,
+            "latestWeek": "2026-12-20",
+            "prevWeek": "2026-12-13",
+            "latestAi": 2,
+            "prevAi": 1,
+            "delta": 1,
+            "summary": "지난주 1개 → 이번 주 2개 AI 언급 (▲1)"
+          },
+          "entityUrl": "https://www.genrank.com/ko-kr/e/%EC%97%90%EB%A9%9C%EB%A6%AC%EC%95%84-gg-pyeongtaek",
+          "localUrl": "/r/gg-pyeongtaek/services-beauty-skincare/%EC%97%90%EB%A9%9C%EB%A6%AC%EC%95%84-gg-pyeongtaek"
+        },
+        {
+          "cardNo": 3,
+          "id": "10f3a23b-e41c-49b5-9e44-aef662bea265",
+          "slug": "피오렌에스테틱-gg-pyeongtaek",
+          "name": "피오렌에스테틱",
+          "aiCount": 3,
+          "aiOutOf": 6,
+          "aiModels": [
+            {
+              "modelId": "serpapi/naver-ai-overview",
+              "label": "네이버 AI 브리핑",
+              "mentions": 2,
+              "meanRank": 2.5
+            },
+            {
+              "modelId": "serpapi/google-ai-overview",
+              "label": "구글 AI 개요",
+              "mentions": 1,
+              "meanRank": 2
+            },
+            {
+              "modelId": "serpapi/naver-ai-mode",
+              "label": "네이버 AI탭",
+              "mentions": 1,
+              "meanRank": 2
+            }
+          ],
+          "mentions": 4,
+          "citations": [
+            {
+              "domain": "m.place.naver.com",
+              "count": 3
+            },
+            {
+              "domain": "map.naver.com",
+              "count": 3
+            }
+          ],
+          "citedAnswers": 1,
+          "weekly": {
+            "available": true,
+            "latestWeek": "2026-12-20",
+            "prevWeek": "2026-12-13",
+            "latestAi": 1,
+            "prevAi": 1,
+            "delta": 0,
+            "summary": "지난주와 같은 1개 AI가 이번 주에도 언급"
+          },
+          "entityUrl": "https://www.genrank.com/ko-kr/e/%ED%94%BC%EC%98%A4%EB%A0%8C%EC%97%90%EC%8A%A4%ED%85%8C%ED%8B%B1-gg-pyeongtaek",
+          "localUrl": "/r/gg-pyeongtaek/services-beauty-skincare/%ED%94%BC%EC%98%A4%EB%A0%8C%EC%97%90%EC%8A%A4%ED%85%8C%ED%8B%B1-gg-pyeongtaek"
+        }
+      ]
+    },
+    {
+      "key": "services-beauty-spa",
+      "name": "스파 및 마사지",
+      "short": "스파·마사지",
+      "group": "beauty",
+      "published": true,
+      "weeksMeasured": 4,
+      "question": {
+        "slug": "services-beauty-spa--gg-pyeongtaek",
+        "text": "평택 마사지 잘하는 곳 추천해 줘",
+        "url": "https://www.genrank.com/ko-kr/q/services-beauty-spa--gg-pyeongtaek"
+      },
+      "genrankUrl": "https://www.genrank.com/ko-kr/c/services-beauty-spa/r/gg-pyeongtaek",
+      "genrankCategoryUrl": "https://www.genrank.com/ko-kr/c/services-beauty-spa",
+      "entityTotal": 79,
+      "answeredModels": 6,
+      "panelSize": 6,
+      "window": {
+        "from": "2026-11-29",
+        "to": "2026-12-20"
+      },
+      "places": [
+        {
+          "cardNo": 1,
+          "id": "42151e9f-642c-485d-81ad-5ee4e65faea8",
+          "slug": "상하이중국정통마사지-gg-pyeongtaek",
+          "name": "상하이중국정통마사지",
+          "aiCount": 1,
+          "aiOutOf": 6,
+          "aiModels": [
+            {
+              "modelId": "serpapi/naver-ai-overview",
+              "label": "네이버 AI 브리핑",
+              "mentions": 4,
+              "meanRank": 1.75
+            }
+          ],
+          "mentions": 4,
+          "citations": [
+            {
+              "domain": "blog.naver.com",
+              "count": 6
+            }
+          ],
+          "citedAnswers": 1,
+          "weekly": {
+            "available": true,
+            "latestWeek": "2026-12-20",
+            "prevWeek": "2026-12-13",
+            "latestAi": 1,
+            "prevAi": 1,
+            "delta": 0,
+            "summary": "지난주와 같은 1개 AI가 이번 주에도 언급"
+          },
+          "entityUrl": "https://www.genrank.com/ko-kr/e/%EC%83%81%ED%95%98%EC%9D%B4%EC%A4%91%EA%B5%AD%EC%A0%95%ED%86%B5%EB%A7%88%EC%82%AC%EC%A7%80-gg-pyeongtaek",
+          "localUrl": "/r/gg-pyeongtaek/services-beauty-spa/%EC%83%81%ED%95%98%EC%9D%B4%EC%A4%91%EA%B5%AD%EC%A0%95%ED%86%B5%EB%A7%88%EC%82%AC%EC%A7%80-gg-pyeongtaek"
+        },
+        {
+          "cardNo": 2,
+          "id": "49ee4de0-f542-4938-9fe5-52b25a4138c0",
+          "slug": "프로아풋앤바디-평택마사지-gg-pyeongtaek",
+          "name": "프로아풋앤바디 평택마사지",
+          "aiCount": 2,
+          "aiOutOf": 6,
+          "aiModels": [
+            {
+              "modelId": "serpapi/naver-ai-mode",
+              "label": "네이버 AI탭",
+              "mentions": 4,
+              "meanRank": 1
+            },
+            {
+              "modelId": "serpapi/naver-ai-overview",
+              "label": "네이버 AI 브리핑",
+              "mentions": 3,
+              "meanRank": 3.33
+            }
+          ],
+          "mentions": 7,
+          "citations": [
+            {
+              "domain": "m.place.naver.com",
+              "count": 10
+            },
+            {
+              "domain": "map.naver.com",
+              "count": 10
+            },
+            {
+              "domain": "blog.naver.com",
+              "count": 6
+            }
+          ],
+          "citedAnswers": 2,
+          "weekly": {
+            "available": true,
+            "latestWeek": "2026-12-20",
+            "prevWeek": "2026-12-13",
+            "latestAi": 2,
+            "prevAi": 2,
+            "delta": 0,
+            "summary": "지난주와 같은 2개 AI가 이번 주에도 언급"
+          },
+          "entityUrl": "https://www.genrank.com/ko-kr/e/%ED%94%84%EB%A1%9C%EC%95%84%ED%92%8B%EC%95%A4%EB%B0%94%EB%94%94-%ED%8F%89%ED%83%9D%EB%A7%88%EC%82%AC%EC%A7%80-gg-pyeongtaek",
+          "localUrl": "/r/gg-pyeongtaek/services-beauty-spa/%ED%94%84%EB%A1%9C%EC%95%84%ED%92%8B%EC%95%A4%EB%B0%94%EB%94%94-%ED%8F%89%ED%83%9D%EB%A7%88%EC%82%AC%EC%A7%80-gg-pyeongtaek"
+        },
+        {
+          "cardNo": 3,
+          "id": "e0c95128-e7c9-415a-be9b-76cefa03d183",
+          "slug": "the아로마테라피-gg-pyeongtaek",
+          "name": "THE아로마테라피",
+          "aiCount": 3,
+          "aiOutOf": 6,
+          "aiModels": [
+            {
+              "modelId": "openai/gpt-6-luna",
+              "label": "GPT",
+              "mentions": 2,
+              "meanRank": 2.5
+            },
+            {
+              "modelId": "google/gemini-3.5-flash-lite",
+              "label": "Gemini",
+              "mentions": 2,
+              "meanRank": 4
+            },
+            {
+              "modelId": "serpapi/naver-ai-overview",
+              "label": "네이버 AI 브리핑",
+              "mentions": 2,
+              "meanRank": 4
+            }
+          ],
+          "mentions": 6,
+          "citations": [
+            {
+              "domain": "mazzang.info",
+              "count": 2
+            },
+            {
+              "domain": "makangs.com",
+              "count": 1
+            },
+            {
+              "domain": "massageda.net",
+              "count": 1
+            }
+          ],
+          "citedAnswers": 2,
+          "weekly": {
+            "available": true,
+            "latestWeek": "2026-12-20",
+            "prevWeek": "2026-12-13",
+            "latestAi": 2,
+            "prevAi": 1,
+            "delta": 1,
+            "summary": "지난주 1개 → 이번 주 2개 AI 언급 (▲1)"
+          },
+          "entityUrl": "https://www.genrank.com/ko-kr/e/the%EC%95%84%EB%A1%9C%EB%A7%88%ED%85%8C%EB%9D%BC%ED%94%BC-gg-pyeongtaek",
+          "localUrl": "/r/gg-pyeongtaek/services-beauty-spa/the%EC%95%84%EB%A1%9C%EB%A7%88%ED%85%8C%EB%9D%BC%ED%94%BC-gg-pyeongtaek"
+        }
+      ]
+    },
+    {
+      "key": "services-beauty-barber",
+      "name": "바버샵",
+      "short": "바버샵",
+      "group": "beauty",
+      "published": true,
+      "weeksMeasured": 4,
+      "question": {
+        "slug": "services-beauty-barber--gg-pyeongtaek",
+        "text": "평택 바버샵 추천해 줘",
+        "url": "https://www.genrank.com/ko-kr/q/services-beauty-barber--gg-pyeongtaek"
+      },
+      "genrankUrl": "https://www.genrank.com/ko-kr/c/services-beauty-barber/r/gg-pyeongtaek",
+      "genrankCategoryUrl": "https://www.genrank.com/ko-kr/c/services-beauty-barber",
+      "entityTotal": 38,
+      "answeredModels": 6,
+      "panelSize": 6,
+      "window": {
+        "from": "2026-11-29",
+        "to": "2026-12-20"
+      },
+      "places": [
+        {
+          "cardNo": 1,
+          "id": "da5e1e6b-6da4-4a37-a575-504af6b4d31d",
+          "slug": "밍키바버샵-gg-pyeongtaek",
+          "name": "밍키바버샵",
+          "aiCount": 6,
+          "aiOutOf": 6,
+          "aiModels": [
+            {
+              "modelId": "openai/gpt-6-luna",
+              "label": "GPT",
+              "mentions": 4,
+              "meanRank": 2
+            },
+            {
+              "modelId": "serpapi/naver-ai-mode",
+              "label": "네이버 AI탭",
+              "mentions": 4,
+              "meanRank": 3.5
+            },
+            {
+              "modelId": "serpapi/google-ai-overview",
+              "label": "구글 AI 개요",
+              "mentions": 3,
+              "meanRank": 1.67
+            },
+            {
+              "modelId": "anthropic/claude-haiku-5.5",
+              "label": "Claude",
+              "mentions": 3,
+              "meanRank": 4.67
+            },
+            {
+              "modelId": "google/gemini-3.5-flash-lite",
+              "label": "Gemini",
+              "mentions": 2,
+              "meanRank": 1
+            },
+            {
+              "modelId": "serpapi/naver-ai-overview",
+              "label": "네이버 AI 브리핑",
+              "mentions": 2,
+              "meanRank": 4.5
+            }
+          ],
+          "mentions": 18,
+          "citations": [
+            {
+              "domain": "m.place.naver.com",
+              "count": 10
+            },
+            {
+              "domain": "map.naver.com",
+              "count": 10
+            },
+            {
+              "domain": "instagram.com",
+              "count": 6
+            }
+          ],
+          "citedAnswers": 6,
+          "weekly": {
+            "available": true,
+            "latestWeek": "2026-12-20",
+            "prevWeek": "2026-12-13",
+            "latestAi": 6,
+            "prevAi": 4,
+            "delta": 2,
+            "summary": "지난주 4개 → 이번 주 6개 AI 언급 (▲2)"
+          },
+          "entityUrl": "https://www.genrank.com/ko-kr/e/%EB%B0%8D%ED%82%A4%EB%B0%94%EB%B2%84%EC%83%B5-gg-pyeongtaek",
+          "localUrl": "/r/gg-pyeongtaek/services-beauty-barber/%EB%B0%8D%ED%82%A4%EB%B0%94%EB%B2%84%EC%83%B5-gg-pyeongtaek"
+        },
+        {
+          "cardNo": 2,
+          "id": "6c8d9fc7-2ba2-4e46-a90c-e6dcd3f37522",
+          "slug": "오디너리-바버샵-gg-pyeongtaek",
+          "name": "오디너리 바버샵",
+          "aiCount": 5,
+          "aiOutOf": 6,
+          "aiModels": [
+            {
+              "modelId": "serpapi/naver-ai-mode",
+              "label": "네이버 AI탭",
+              "mentions": 4,
+              "meanRank": 1.25
+            },
+            {
+              "modelId": "openai/gpt-6-luna",
+              "label": "GPT",
+              "mentions": 3,
+              "meanRank": 1.33
+            },
+            {
+              "modelId": "serpapi/naver-ai-overview",
+              "label": "네이버 AI 브리핑",
+              "mentions": 3,
+              "meanRank": 2.67
+            },
+            {
+              "modelId": "serpapi/google-ai-overview",
+              "label": "구글 AI 개요",
+              "mentions": 2,
+              "meanRank": 1.5
+            },
+            {
+              "modelId": "google/gemini-3.5-flash-lite",
+              "label": "Gemini",
+              "mentions": 1,
+              "meanRank": 2
+            }
+          ],
+          "mentions": 13,
+          "citations": [
+            {
+              "domain": "m.place.naver.com",
+              "count": 10
+            },
+            {
+              "domain": "map.naver.com",
+              "count": 10
+            },
+            {
+              "domain": "blog.naver.com",
+              "count": 2
+            }
+          ],
+          "citedAnswers": 2,
+          "weekly": {
+            "available": true,
+            "latestWeek": "2026-12-20",
+            "prevWeek": "2026-12-13",
+            "latestAi": 2,
+            "prevAi": 3,
+            "delta": -1,
+            "summary": "지난주 3개 → 이번 주 2개 AI 언급 (▼1)"
+          },
+          "entityUrl": "https://www.genrank.com/ko-kr/e/%EC%98%A4%EB%94%94%EB%84%88%EB%A6%AC-%EB%B0%94%EB%B2%84%EC%83%B5-gg-pyeongtaek",
+          "localUrl": "/r/gg-pyeongtaek/services-beauty-barber/%EC%98%A4%EB%94%94%EB%84%88%EB%A6%AC-%EB%B0%94%EB%B2%84%EC%83%B5-gg-pyeongtaek"
+        },
+        {
+          "cardNo": 3,
+          "id": "1664d0bf-983b-4632-a8aa-e3593c80fa8a",
+          "slug": "부초바버샵-gg-pyeongtaek",
+          "name": "부초바버샵",
+          "aiCount": 3,
+          "aiOutOf": 6,
+          "aiModels": [
+            {
+              "modelId": "serpapi/naver-ai-overview",
+              "label": "네이버 AI 브리핑",
+              "mentions": 4,
+              "meanRank": 2.25
+            },
+            {
+              "modelId": "serpapi/google-ai-overview",
+              "label": "구글 AI 개요",
+              "mentions": 1,
+              "meanRank": 1
+            },
+            {
+              "modelId": "serpapi/naver-ai-mode",
+              "label": "네이버 AI탭",
+              "mentions": 1,
+              "meanRank": 10
+            }
+          ],
+          "mentions": 6,
+          "citations": [
+            {
+              "domain": "m.place.naver.com",
+              "count": 10
+            },
+            {
+              "domain": "map.naver.com",
+              "count": 10
+            },
+            {
+              "domain": "blog.naver.com",
+              "count": 2
+            }
+          ],
+          "citedAnswers": 2,
+          "weekly": {
+            "available": true,
+            "latestWeek": "2026-12-20",
+            "prevWeek": "2026-12-13",
+            "latestAi": 2,
+            "prevAi": 1,
+            "delta": 1,
+            "summary": "지난주 1개 → 이번 주 2개 AI 언급 (▲1)"
+          },
+          "entityUrl": "https://www.genrank.com/ko-kr/e/%EB%B6%80%EC%B4%88%EB%B0%94%EB%B2%84%EC%83%B5-gg-pyeongtaek",
+          "localUrl": "/r/gg-pyeongtaek/services-beauty-barber/%EB%B6%80%EC%B4%88%EB%B0%94%EB%B2%84%EC%83%B5-gg-pyeongtaek"
+        }
+      ]
+    },
+    {
+      "key": "services-fitness-gyms",
+      "name": "헬스장",
+      "short": "헬스장",
+      "group": "active",
+      "published": true,
+      "weeksMeasured": 4,
+      "question": {
+        "slug": "services-fitness-gyms--gg-pyeongtaek",
+        "text": "평택 헬스장 추천해 줘",
+        "url": "https://www.genrank.com/ko-kr/q/services-fitness-gyms--gg-pyeongtaek"
+      },
+      "genrankUrl": "https://www.genrank.com/ko-kr/c/services-fitness-gyms/r/gg-pyeongtaek",
+      "genrankCategoryUrl": "https://www.genrank.com/ko-kr/c/services-fitness-gyms",
+      "entityTotal": 51,
+      "answeredModels": 6,
+      "panelSize": 6,
+      "window": {
+        "from": "2026-11-29",
+        "to": "2026-12-20"
+      },
+      "places": [
+        {
+          "cardNo": 1,
+          "id": "57bfcd71-c101-4336-a453-7cbe07cefb36",
+          "slug": "넥스트짐-평택비전점-gg-pyeongtaek",
+          "name": "넥스트짐 평택비전점",
+          "aiCount": 4,
+          "aiOutOf": 6,
+          "aiModels": [
+            {
+              "modelId": "serpapi/naver-ai-overview",
+              "label": "네이버 AI 브리핑",
+              "mentions": 4,
+              "meanRank": 2.75
+            },
+            {
+              "modelId": "serpapi/naver-ai-mode",
+              "label": "네이버 AI탭",
+              "mentions": 4,
+              "meanRank": 5.25
+            },
+            {
+              "modelId": "openai/gpt-6-luna",
+              "label": "GPT",
+              "mentions": 2,
+              "meanRank": 1
+            },
+            {
+              "modelId": "serpapi/google-ai-overview",
+              "label": "구글 AI 개요",
+              "mentions": 1,
+              "meanRank": 2
+            }
+          ],
+          "mentions": 11,
+          "citations": [
+            {
+              "domain": "m.place.naver.com",
+              "count": 10
+            },
+            {
+              "domain": "map.naver.com",
+              "count": 10
+            },
+            {
+              "domain": "blog.naver.com",
+              "count": 4
+            }
+          ],
+          "citedAnswers": 3,
+          "weekly": {
+            "available": true,
+            "latestWeek": "2026-12-20",
+            "prevWeek": "2026-12-13",
+            "latestAi": 3,
+            "prevAi": 3,
+            "delta": 0,
+            "summary": "지난주와 같은 3개 AI가 이번 주에도 언급"
+          },
+          "entityUrl": "https://www.genrank.com/ko-kr/e/%EB%84%A5%EC%8A%A4%ED%8A%B8%EC%A7%90-%ED%8F%89%ED%83%9D%EB%B9%84%EC%A0%84%EC%A0%90-gg-pyeongtaek",
+          "localUrl": "/r/gg-pyeongtaek/services-fitness-gyms/%EB%84%A5%EC%8A%A4%ED%8A%B8%EC%A7%90-%ED%8F%89%ED%83%9D%EB%B9%84%EC%A0%84%EC%A0%90-gg-pyeongtaek"
+        },
+        {
+          "cardNo": 2,
+          "id": "2f0f0809-64bc-4c27-90de-871ef4e6eada",
+          "slug": "타임피트니스-평택-고덕점-gg-pyeongtaek",
+          "name": "타임피트니스 평택 고덕점",
+          "aiCount": 5,
+          "aiOutOf": 6,
+          "aiModels": [
+            {
+              "modelId": "serpapi/google-ai-overview",
+              "label": "구글 AI 개요",
+              "mentions": 4,
+              "meanRank": 1.5
+            },
+            {
+              "modelId": "openai/gpt-6-luna",
+              "label": "GPT",
+              "mentions": 3,
+              "meanRank": 1.67
+            },
+            {
+              "modelId": "anthropic/claude-haiku-5.5",
+              "label": "Claude",
+              "mentions": 2,
+              "meanRank": 2
+            },
+            {
+              "modelId": "serpapi/naver-ai-mode",
+              "label": "네이버 AI탭",
+              "mentions": 2,
+              "meanRank": 7
+            },
+            {
+              "modelId": "google/gemini-3.5-flash-lite",
+              "label": "Gemini",
+              "mentions": 1,
+              "meanRank": 7
+            }
+          ],
+          "mentions": 12,
+          "citations": [
+            {
+              "domain": "daangn.com",
+              "count": 3
+            },
+            {
+              "domain": "timefitness.co.kr",
+              "count": 3
+            },
+            {
+              "domain": "besttimes.co.kr",
+              "count": 1
+            }
+          ],
+          "citedAnswers": 3,
+          "weekly": {
+            "available": true,
+            "latestWeek": "2026-12-20",
+            "prevWeek": "2026-12-13",
+            "latestAi": 3,
+            "prevAi": 3,
+            "delta": 0,
+            "summary": "지난주와 같은 3개 AI가 이번 주에도 언급"
+          },
+          "entityUrl": "https://www.genrank.com/ko-kr/e/%ED%83%80%EC%9E%84%ED%94%BC%ED%8A%B8%EB%8B%88%EC%8A%A4-%ED%8F%89%ED%83%9D-%EA%B3%A0%EB%8D%95%EC%A0%90-gg-pyeongtaek",
+          "localUrl": "/r/gg-pyeongtaek/services-fitness-gyms/%ED%83%80%EC%9E%84%ED%94%BC%ED%8A%B8%EB%8B%88%EC%8A%A4-%ED%8F%89%ED%83%9D-%EA%B3%A0%EB%8D%95%EC%A0%90-gg-pyeongtaek"
+        },
+        {
+          "cardNo": 3,
+          "id": "c1f8c879-a2b9-4f86-8410-5f415d8497a5",
+          "slug": "그레이스짐-gg-pyeongtaek",
+          "name": "그레이스짐",
+          "aiCount": 4,
+          "aiOutOf": 6,
+          "aiModels": [
+            {
+              "modelId": "serpapi/naver-ai-overview",
+              "label": "네이버 AI 브리핑",
+              "mentions": 4,
+              "meanRank": 2.5
+            },
+            {
+              "modelId": "anthropic/claude-haiku-5.5",
+              "label": "Claude",
+              "mentions": 1,
+              "meanRank": 4
+            },
+            {
+              "modelId": "serpapi/google-ai-overview",
+              "label": "구글 AI 개요",
+              "mentions": 1,
+              "meanRank": 4
+            },
+            {
+              "modelId": "serpapi/naver-ai-mode",
+              "label": "네이버 AI탭",
+              "mentions": 1,
+              "meanRank": 10
+            }
+          ],
+          "mentions": 7,
+          "citations": [
+            {
+              "domain": "m.place.naver.com",
+              "count": 10
+            },
+            {
+              "domain": "map.naver.com",
+              "count": 10
+            },
+            {
+              "domain": "blog.naver.com",
+              "count": 5
+            }
+          ],
+          "citedAnswers": 4,
+          "weekly": {
+            "available": true,
+            "latestWeek": "2026-12-20",
+            "prevWeek": "2026-12-13",
+            "latestAi": 4,
+            "prevAi": 1,
+            "delta": 3,
+            "summary": "지난주 1개 → 이번 주 4개 AI 언급 (▲3)"
+          },
+          "entityUrl": "https://www.genrank.com/ko-kr/e/%EA%B7%B8%EB%A0%88%EC%9D%B4%EC%8A%A4%EC%A7%90-gg-pyeongtaek",
+          "localUrl": "/r/gg-pyeongtaek/services-fitness-gyms/%EA%B7%B8%EB%A0%88%EC%9D%B4%EC%8A%A4%EC%A7%90-gg-pyeongtaek"
+        }
+      ]
+    },
+    {
+      "key": "services-fitness-yoga",
+      "name": "요가 및 필라테스 스튜디오",
+      "short": "요가·필라테스",
+      "group": "active",
+      "published": true,
+      "weeksMeasured": 4,
+      "question": {
+        "slug": "services-fitness-yoga--gg-pyeongtaek",
+        "text": "평택 필라테스 추천해 줘",
+        "url": "https://www.genrank.com/ko-kr/q/services-fitness-yoga--gg-pyeongtaek"
+      },
+      "genrankUrl": "https://www.genrank.com/ko-kr/c/services-fitness-yoga/r/gg-pyeongtaek",
+      "genrankCategoryUrl": "https://www.genrank.com/ko-kr/c/services-fitness-yoga",
+      "entityTotal": 67,
+      "answeredModels": 6,
+      "panelSize": 6,
+      "window": {
+        "from": "2026-11-29",
+        "to": "2026-12-20"
+      },
+      "places": [
+        {
+          "cardNo": 1,
+          "id": "8773825d-d3cf-4dbb-b557-95b185915aab",
+          "slug": "이지원필라테스-평택점-gg-pyeongtaek",
+          "name": "이지원필라테스 평택점",
+          "aiCount": 4,
+          "aiOutOf": 6,
+          "aiModels": [
+            {
+              "modelId": "google/gemini-3.5-flash-lite",
+              "label": "Gemini",
+              "mentions": 4,
+              "meanRank": 3
+            },
+            {
+              "modelId": "serpapi/naver-ai-overview",
+              "label": "네이버 AI 브리핑",
+              "mentions": 3,
+              "meanRank": 2.67
+            },
+            {
+              "modelId": "openai/gpt-6-luna",
+              "label": "GPT",
+              "mentions": 1,
+              "meanRank": 4
+            },
+            {
+              "modelId": "anthropic/claude-haiku-5.5",
+              "label": "Claude",
+              "mentions": 1,
+              "meanRank": 6
+            }
+          ],
+          "mentions": 9,
+          "citations": [
+            {
+              "domain": "blog.naver.com",
+              "count": 8
+            },
+            {
+              "domain": "daangn.com",
+              "count": 4
+            },
+            {
+              "domain": "da-gym.co.kr",
+              "count": 2
+            }
+          ],
+          "citedAnswers": 3,
+          "weekly": {
+            "available": true,
+            "latestWeek": "2026-12-20",
+            "prevWeek": "2026-12-13",
+            "latestAi": 3,
+            "prevAi": 2,
+            "delta": 1,
+            "summary": "지난주 2개 → 이번 주 3개 AI 언급 (▲1)"
+          },
+          "entityUrl": "https://www.genrank.com/ko-kr/e/%EC%9D%B4%EC%A7%80%EC%9B%90%ED%95%84%EB%9D%BC%ED%85%8C%EC%8A%A4-%ED%8F%89%ED%83%9D%EC%A0%90-gg-pyeongtaek",
+          "localUrl": "/r/gg-pyeongtaek/services-fitness-yoga/%EC%9D%B4%EC%A7%80%EC%9B%90%ED%95%84%EB%9D%BC%ED%85%8C%EC%8A%A4-%ED%8F%89%ED%83%9D%EC%A0%90-gg-pyeongtaek"
+        },
+        {
+          "cardNo": 2,
+          "id": "6491153c-9e92-4acc-877b-0491e8863a98",
+          "slug": "리더필라테스-평택고덕국제점-gg-pyeongtaek",
+          "name": "리더필라테스 평택고덕국제점",
+          "aiCount": 5,
+          "aiOutOf": 6,
+          "aiModels": [
+            {
+              "modelId": "google/gemini-3.5-flash-lite",
+              "label": "Gemini",
+              "mentions": 4,
+              "meanRank": 2.25
+            },
+            {
+              "modelId": "serpapi/naver-ai-mode",
+              "label": "네이버 AI탭",
+              "mentions": 3,
+              "meanRank": 3.67
+            },
+            {
+              "modelId": "serpapi/naver-ai-overview",
+              "label": "네이버 AI 브리핑",
+              "mentions": 1,
+              "meanRank": 1
+            },
+            {
+              "modelId": "openai/gpt-6-luna",
+              "label": "GPT",
+              "mentions": 1,
+              "meanRank": 5
+            },
+            {
+              "modelId": "serpapi/google-ai-overview",
+              "label": "구글 AI 개요",
+              "mentions": 1,
+              "meanRank": 6
+            }
+          ],
+          "mentions": 10,
+          "citations": [
+            {
+              "domain": "daangn.com",
+              "count": 4
+            },
+            {
+              "domain": "da-gym.co.kr",
+              "count": 2
+            },
+            {
+              "domain": "jwpilates.com",
+              "count": 2
+            }
+          ],
+          "citedAnswers": 2,
+          "weekly": {
+            "available": true,
+            "latestWeek": "2026-12-20",
+            "prevWeek": "2026-12-13",
+            "latestAi": 2,
+            "prevAi": 3,
+            "delta": -1,
+            "summary": "지난주 3개 → 이번 주 2개 AI 언급 (▼1)"
+          },
+          "entityUrl": "https://www.genrank.com/ko-kr/e/%EB%A6%AC%EB%8D%94%ED%95%84%EB%9D%BC%ED%85%8C%EC%8A%A4-%ED%8F%89%ED%83%9D%EA%B3%A0%EB%8D%95%EA%B5%AD%EC%A0%9C%EC%A0%90-gg-pyeongtaek",
+          "localUrl": "/r/gg-pyeongtaek/services-fitness-yoga/%EB%A6%AC%EB%8D%94%ED%95%84%EB%9D%BC%ED%85%8C%EC%8A%A4-%ED%8F%89%ED%83%9D%EA%B3%A0%EB%8D%95%EA%B5%AD%EC%A0%9C%EC%A0%90-gg-pyeongtaek"
+        },
+        {
+          "cardNo": 3,
+          "id": "7564e290-7a21-4f3b-a142-9b0df7584f7c",
+          "slug": "마이필라테스-이충점-gg-pyeongtaek",
+          "name": "마이필라테스 이충점",
+          "aiCount": 4,
+          "aiOutOf": 6,
+          "aiModels": [
+            {
+              "modelId": "serpapi/naver-ai-mode",
+              "label": "네이버 AI탭",
+              "mentions": 4,
+              "meanRank": 1.25
+            },
+            {
+              "modelId": "anthropic/claude-haiku-5.5",
+              "label": "Claude",
+              "mentions": 3,
+              "meanRank": 6.33
+            },
+            {
+              "modelId": "openai/gpt-6-luna",
+              "label": "GPT",
+              "mentions": 2,
+              "meanRank": 3
+            },
+            {
+              "modelId": "serpapi/google-ai-overview",
+              "label": "구글 AI 개요",
+              "mentions": 1,
+              "meanRank": 7
+            }
+          ],
+          "mentions": 10,
+          "citations": [
+            {
+              "domain": "m.place.naver.com",
+              "count": 10
+            },
+            {
+              "domain": "map.naver.com",
+              "count": 10
+            },
+            {
+              "domain": "brunch.infokakao.com",
+              "count": 1
+            }
+          ],
+          "citedAnswers": 3,
+          "weekly": {
+            "available": true,
+            "latestWeek": "2026-12-20",
+            "prevWeek": "2026-12-13",
+            "latestAi": 3,
+            "prevAi": 2,
+            "delta": 1,
+            "summary": "지난주 2개 → 이번 주 3개 AI 언급 (▲1)"
+          },
+          "entityUrl": "https://www.genrank.com/ko-kr/e/%EB%A7%88%EC%9D%B4%ED%95%84%EB%9D%BC%ED%85%8C%EC%8A%A4-%EC%9D%B4%EC%B6%A9%EC%A0%90-gg-pyeongtaek",
+          "localUrl": "/r/gg-pyeongtaek/services-fitness-yoga/%EB%A7%88%EC%9D%B4%ED%95%84%EB%9D%BC%ED%85%8C%EC%8A%A4-%EC%9D%B4%EC%B6%A9%EC%A0%90-gg-pyeongtaek"
+        }
+      ]
+    },
+    {
+      "key": "services-fitness-pt",
+      "name": "PT 스튜디오",
+      "short": "PT 스튜디오",
+      "group": "active",
+      "published": true,
+      "weeksMeasured": 4,
+      "question": {
+        "slug": "services-fitness-pt--gg-pyeongtaek",
+        "text": "평택 PT 잘하는 곳 추천해 줘",
+        "url": "https://www.genrank.com/ko-kr/q/services-fitness-pt--gg-pyeongtaek"
+      },
+      "genrankUrl": "https://www.genrank.com/ko-kr/c/services-fitness-pt/r/gg-pyeongtaek",
+      "genrankCategoryUrl": "https://www.genrank.com/ko-kr/c/services-fitness-pt",
+      "entityTotal": 79,
+      "answeredModels": 6,
+      "panelSize": 6,
+      "window": {
+        "from": "2026-11-29",
+        "to": "2026-12-20"
+      },
+      "places": [
+        {
+          "cardNo": 1,
+          "id": "7c14b9eb-ef26-47f5-9e02-679306073497",
+          "slug": "제이에스pt평택고덕점-gg-pyeongtaek",
+          "name": "제이에스PT평택고덕점",
+          "aiCount": 3,
+          "aiOutOf": 6,
+          "aiModels": [
+            {
+              "modelId": "serpapi/naver-ai-overview",
+              "label": "네이버 AI 브리핑",
+              "mentions": 4,
+              "meanRank": 2.5
+            },
+            {
+              "modelId": "openai/gpt-6-luna",
+              "label": "GPT",
+              "mentions": 1,
+              "meanRank": 1
+            },
+            {
+              "modelId": "serpapi/naver-ai-mode",
+              "label": "네이버 AI탭",
+              "mentions": 1,
+              "meanRank": 8
+            }
+          ],
+          "mentions": 6,
+          "citations": [
+            {
+              "domain": "m.place.naver.com",
+              "count": 10
+            },
+            {
+              "domain": "map.naver.com",
+              "count": 10
+            },
+            {
+              "domain": "blog.naver.com",
+              "count": 8
+            }
+          ],
+          "citedAnswers": 2,
+          "weekly": {
+            "available": true,
+            "latestWeek": "2026-12-20",
+            "prevWeek": "2026-12-13",
+            "latestAi": 2,
+            "prevAi": 2,
+            "delta": 0,
+            "summary": "지난주와 같은 2개 AI가 이번 주에도 언급"
+          },
+          "entityUrl": "https://www.genrank.com/ko-kr/e/%EC%A0%9C%EC%9D%B4%EC%97%90%EC%8A%A4pt%ED%8F%89%ED%83%9D%EA%B3%A0%EB%8D%95%EC%A0%90-gg-pyeongtaek",
+          "localUrl": "/r/gg-pyeongtaek/services-fitness-pt/%EC%A0%9C%EC%9D%B4%EC%97%90%EC%8A%A4pt%ED%8F%89%ED%83%9D%EA%B3%A0%EB%8D%95%EC%A0%90-gg-pyeongtaek"
+        },
+        {
+          "cardNo": 2,
+          "id": "7104b4ed-b17a-4d27-ac32-7b519c92b340",
+          "slug": "180도pt-평택송탄점-gg-pyeongtaek",
+          "name": "180도PT 평택송탄점",
+          "aiCount": 4,
+          "aiOutOf": 6,
+          "aiModels": [
+            {
+              "modelId": "serpapi/google-ai-overview",
+              "label": "구글 AI 개요",
+              "mentions": 3,
+              "meanRank": 3.67
+            },
+            {
+              "modelId": "google/gemini-3.5-flash-lite",
+              "label": "Gemini",
+              "mentions": 3,
+              "meanRank": 4.67
+            },
+            {
+              "modelId": "serpapi/naver-ai-overview",
+              "label": "네이버 AI 브리핑",
+              "mentions": 2,
+              "meanRank": 1
+            },
+            {
+              "modelId": "serpapi/naver-ai-mode",
+              "label": "네이버 AI탭",
+              "mentions": 1,
+              "meanRank": 6
+            }
+          ],
+          "mentions": 9,
+          "citations": [
+            {
+              "domain": "da-gym.co.kr",
+              "count": 3
+            },
+            {
+              "domain": "180pt.co.kr",
+              "count": 1
+            },
+            {
+              "domain": "soomgo.com",
+              "count": 1
+            }
+          ],
+          "citedAnswers": 1,
+          "weekly": {
+            "available": true,
+            "latestWeek": "2026-12-20",
+            "prevWeek": "2026-12-13",
+            "latestAi": 1,
+            "prevAi": 2,
+            "delta": -1,
+            "summary": "지난주 2개 → 이번 주 1개 AI 언급 (▼1)"
+          },
+          "entityUrl": "https://www.genrank.com/ko-kr/e/180%EB%8F%84pt-%ED%8F%89%ED%83%9D%EC%86%A1%ED%83%84%EC%A0%90-gg-pyeongtaek",
+          "localUrl": "/r/gg-pyeongtaek/services-fitness-pt/180%EB%8F%84pt-%ED%8F%89%ED%83%9D%EC%86%A1%ED%83%84%EC%A0%90-gg-pyeongtaek"
+        },
+        {
+          "cardNo": 3,
+          "id": "c1f8c879-a2b9-4f86-8410-5f415d8497a5",
+          "slug": "그레이스짐-gg-pyeongtaek",
+          "name": "그레이스짐",
+          "aiCount": 4,
+          "aiOutOf": 6,
+          "aiModels": [
+            {
+              "modelId": "serpapi/naver-ai-overview",
+              "label": "네이버 AI 브리핑",
+              "mentions": 3,
+              "meanRank": 3.33
+            },
+            {
+              "modelId": "serpapi/naver-ai-mode",
+              "label": "네이버 AI탭",
+              "mentions": 2,
+              "meanRank": 7.5
+            },
+            {
+              "modelId": "google/gemini-3.5-flash-lite",
+              "label": "Gemini",
+              "mentions": 1,
+              "meanRank": 4
+            },
+            {
+              "modelId": "serpapi/google-ai-overview",
+              "label": "구글 AI 개요",
+              "mentions": 1,
+              "meanRank": 7
+            }
+          ],
+          "mentions": 7,
+          "citations": [
+            {
+              "domain": "m.place.naver.com",
+              "count": 10
+            },
+            {
+              "domain": "map.naver.com",
+              "count": 10
+            },
+            {
+              "domain": "blog.naver.com",
+              "count": 8
+            }
+          ],
+          "citedAnswers": 3,
+          "weekly": {
+            "available": true,
+            "latestWeek": "2026-12-20",
+            "prevWeek": "2026-12-13",
+            "latestAi": 3,
+            "prevAi": 1,
+            "delta": 2,
+            "summary": "지난주 1개 → 이번 주 3개 AI 언급 (▲2)"
+          },
+          "entityUrl": "https://www.genrank.com/ko-kr/e/%EA%B7%B8%EB%A0%88%EC%9D%B4%EC%8A%A4%EC%A7%90-gg-pyeongtaek",
+          "localUrl": "/r/gg-pyeongtaek/services-fitness-pt/%EA%B7%B8%EB%A0%88%EC%9D%B4%EC%8A%A4%EC%A7%90-gg-pyeongtaek"
+        }
+      ]
+    },
+    {
+      "key": "services-health-dental",
+      "name": "치과",
+      "short": "치과",
+      "group": "active",
+      "published": true,
+      "weeksMeasured": 4,
+      "question": {
+        "slug": "services-health-dental--gg-pyeongtaek",
+        "text": "평택 치과 추천해 줘",
+        "url": "https://www.genrank.com/ko-kr/q/services-health-dental--gg-pyeongtaek"
+      },
+      "genrankUrl": "https://www.genrank.com/ko-kr/c/services-health-dental/r/gg-pyeongtaek",
+      "genrankCategoryUrl": "https://www.genrank.com/ko-kr/c/services-health-dental",
+      "entityTotal": 76,
+      "answeredModels": 6,
+      "panelSize": 6,
+      "window": {
+        "from": "2026-11-29",
+        "to": "2026-12-20"
+      },
+      "places": [
+        {
+          "cardNo": 1,
+          "id": "da7227ca-e973-441f-93ff-5278392681b2",
+          "slug": "365래온치과병원-gg-pyeongtaek",
+          "name": "365래온치과병원",
+          "aiCount": 3,
+          "aiOutOf": 6,
+          "aiModels": [
+            {
+              "modelId": "serpapi/google-ai-overview",
+              "label": "구글 AI 개요",
+              "mentions": 4,
+              "meanRank": 1.25
+            },
+            {
+              "modelId": "serpapi/naver-ai-mode",
+              "label": "네이버 AI탭",
+              "mentions": 4,
+              "meanRank": 2.75
+            },
+            {
+              "modelId": "openai/gpt-6-luna",
+              "label": "GPT",
+              "mentions": 3,
+              "meanRank": 2.67
+            }
+          ],
+          "mentions": 11,
+          "citations": [
+            {
+              "domain": "m.place.naver.com",
+              "count": 10
+            },
+            {
+              "domain": "map.naver.com",
+              "count": 10
+            },
+            {
+              "domain": "365raeon.co.kr",
+              "count": 1
+            }
+          ],
+          "citedAnswers": 3,
+          "weekly": {
+            "available": true,
+            "latestWeek": "2026-12-20",
+            "prevWeek": "2026-12-13",
+            "latestAi": 3,
+            "prevAi": 3,
+            "delta": 0,
+            "summary": "지난주와 같은 3개 AI가 이번 주에도 언급"
+          },
+          "entityUrl": "https://www.genrank.com/ko-kr/e/365%EB%9E%98%EC%98%A8%EC%B9%98%EA%B3%BC%EB%B3%91%EC%9B%90-gg-pyeongtaek",
+          "localUrl": "/r/gg-pyeongtaek/services-health-dental/365%EB%9E%98%EC%98%A8%EC%B9%98%EA%B3%BC%EB%B3%91%EC%9B%90-gg-pyeongtaek"
+        },
+        {
+          "cardNo": 2,
+          "id": "74e5719e-3cf7-4dc2-af97-aab9ab3ca61a",
+          "slug": "팀플란트치과-gg-pyeongtaek",
+          "name": "팀플란트치과",
+          "aiCount": 2,
+          "aiOutOf": 6,
+          "aiModels": [
+            {
+              "modelId": "openai/gpt-6-luna",
+              "label": "GPT",
+              "mentions": 4,
+              "meanRank": 1.5
+            },
+            {
+              "modelId": "google/gemini-3.5-flash-lite",
+              "label": "Gemini",
+              "mentions": 3,
+              "meanRank": 1.33
+            }
+          ],
+          "mentions": 7,
+          "citations": [
+            {
+              "domain": "365raeon.co.kr",
+              "count": 1
+            },
+            {
+              "domain": "goodoc.co.kr",
+              "count": 1
+            },
+            {
+              "domain": "hira.or.kr",
+              "count": 1
+            }
+          ],
+          "citedAnswers": 2,
+          "weekly": {
+            "available": true,
+            "latestWeek": "2026-12-20",
+            "prevWeek": "2026-12-13",
+            "latestAi": 2,
+            "prevAi": 2,
+            "delta": 0,
+            "summary": "지난주와 같은 2개 AI가 이번 주에도 언급"
+          },
+          "entityUrl": "https://www.genrank.com/ko-kr/e/%ED%8C%80%ED%94%8C%EB%9E%80%ED%8A%B8%EC%B9%98%EA%B3%BC-gg-pyeongtaek",
+          "localUrl": "/r/gg-pyeongtaek/services-health-dental/%ED%8C%80%ED%94%8C%EB%9E%80%ED%8A%B8%EC%B9%98%EA%B3%BC-gg-pyeongtaek"
+        },
+        {
+          "cardNo": 3,
+          "id": "06fb6ae7-bb91-4d0a-988a-be9ac4ea94a8",
+          "slug": "굿모닝치과-gg-pyeongtaek",
+          "name": "굿모닝치과",
+          "aiCount": 1,
+          "aiOutOf": 6,
+          "aiModels": [
+            {
+              "modelId": "serpapi/naver-ai-overview",
+              "label": "네이버 AI 브리핑",
+              "mentions": 3,
+              "meanRank": 1.33
+            }
+          ],
+          "mentions": 3,
+          "citations": [
+            {
+              "domain": "blog.naver.com",
+              "count": 1
+            },
+            {
+              "domain": "boily.co.kr",
+              "count": 1
+            },
+            {
+              "domain": "cafe.naver.com",
+              "count": 1
+            }
+          ],
+          "citedAnswers": 1,
+          "weekly": {
+            "available": true,
+            "latestWeek": "2026-12-20",
+            "prevWeek": "2026-12-13",
+            "latestAi": 1,
+            "prevAi": 1,
+            "delta": 0,
+            "summary": "지난주와 같은 1개 AI가 이번 주에도 언급"
+          },
+          "entityUrl": "https://www.genrank.com/ko-kr/e/%EA%B5%BF%EB%AA%A8%EB%8B%9D%EC%B9%98%EA%B3%BC-gg-pyeongtaek",
+          "localUrl": "/r/gg-pyeongtaek/services-health-dental/%EA%B5%BF%EB%AA%A8%EB%8B%9D%EC%B9%98%EA%B3%BC-gg-pyeongtaek"
+        }
+      ]
+    },
+    {
+      "key": "services-health-oriental",
+      "name": "한의원",
+      "short": "한의원",
+      "group": "active",
+      "published": true,
+      "weeksMeasured": 4,
+      "question": {
+        "slug": "services-health-oriental--gg-pyeongtaek",
+        "text": "평택 한의원 추천해 줘",
+        "url": "https://www.genrank.com/ko-kr/q/services-health-oriental--gg-pyeongtaek"
+      },
+      "genrankUrl": "https://www.genrank.com/ko-kr/c/services-health-oriental/r/gg-pyeongtaek",
+      "genrankCategoryUrl": "https://www.genrank.com/ko-kr/c/services-health-oriental",
+      "entityTotal": 45,
+      "answeredModels": 6,
+      "panelSize": 6,
+      "window": {
+        "from": "2026-11-29",
+        "to": "2026-12-20"
+      },
+      "places": [
+        {
+          "cardNo": 1,
+          "id": "fd2a9e52-6c67-456e-b7f3-0ddf5684b359",
+          "slug": "평택사랑인한의원-gg-pyeongtaek",
+          "name": "평택사랑인한의원",
+          "aiCount": 6,
+          "aiOutOf": 6,
+          "aiModels": [
+            {
+              "modelId": "serpapi/google-ai-overview",
+              "label": "구글 AI 개요",
+              "mentions": 4,
+              "meanRank": 1.25
+            },
+            {
+              "modelId": "serpapi/naver-ai-mode",
+              "label": "네이버 AI탭",
+              "mentions": 4,
+              "meanRank": 2
+            },
+            {
+              "modelId": "google/gemini-3.5-flash-lite",
+              "label": "Gemini",
+              "mentions": 4,
+              "meanRank": 2.5
+            },
+            {
+              "modelId": "anthropic/claude-haiku-5.5",
+              "label": "Claude",
+              "mentions": 4,
+              "meanRank": 3.75
+            },
+            {
+              "modelId": "openai/gpt-6-luna",
+              "label": "GPT",
+              "mentions": 3,
+              "meanRank": 1
+            },
+            {
+              "modelId": "serpapi/naver-ai-overview",
+              "label": "네이버 AI 브리핑",
+              "mentions": 1,
+              "meanRank": 1
+            }
+          ],
+          "mentions": 20,
+          "citations": [
+            {
+              "domain": "m.place.naver.com",
+              "count": 5
+            },
+            {
+              "domain": "map.naver.com",
+              "count": 5
+            },
+            {
+              "domain": "modoodoc.com",
+              "count": 4
+            }
+          ],
+          "citedAnswers": 6,
+          "weekly": {
+            "available": true,
+            "latestWeek": "2026-12-20",
+            "prevWeek": "2026-12-13",
+            "latestAi": 6,
+            "prevAi": 4,
+            "delta": 2,
+            "summary": "지난주 4개 → 이번 주 6개 AI 언급 (▲2)"
+          },
+          "entityUrl": "https://www.genrank.com/ko-kr/e/%ED%8F%89%ED%83%9D%EC%82%AC%EB%9E%91%EC%9D%B8%ED%95%9C%EC%9D%98%EC%9B%90-gg-pyeongtaek",
+          "localUrl": "/r/gg-pyeongtaek/services-health-oriental/%ED%8F%89%ED%83%9D%EC%82%AC%EB%9E%91%EC%9D%B8%ED%95%9C%EC%9D%98%EC%9B%90-gg-pyeongtaek"
+        },
+        {
+          "cardNo": 2,
+          "id": "2c75388d-e016-4392-92e3-2be30a8caa9c",
+          "slug": "지제온한의원-gg-pyeongtaek",
+          "name": "지제온한의원",
+          "aiCount": 3,
+          "aiOutOf": 6,
+          "aiModels": [
+            {
+              "modelId": "serpapi/naver-ai-overview",
+              "label": "네이버 AI 브리핑",
+              "mentions": 4,
+              "meanRank": 2.75
+            },
+            {
+              "modelId": "openai/gpt-6-luna",
+              "label": "GPT",
+              "mentions": 1,
+              "meanRank": 2
+            },
+            {
+              "modelId": "serpapi/google-ai-overview",
+              "label": "구글 AI 개요",
+              "mentions": 1,
+              "meanRank": 5
+            }
+          ],
+          "mentions": 6,
+          "citations": [
+            {
+              "domain": "genrank.com",
+              "count": 2
+            },
+            {
+              "domain": "hanidoc.com",
+              "count": 2
+            },
+            {
+              "domain": "hira.or.kr",
+              "count": 1
+            }
+          ],
+          "citedAnswers": 2,
+          "weekly": {
+            "available": true,
+            "latestWeek": "2026-12-20",
+            "prevWeek": "2026-12-13",
+            "latestAi": 2,
+            "prevAi": 1,
+            "delta": 1,
+            "summary": "지난주 1개 → 이번 주 2개 AI 언급 (▲1)"
+          },
+          "entityUrl": "https://www.genrank.com/ko-kr/e/%EC%A7%80%EC%A0%9C%EC%98%A8%ED%95%9C%EC%9D%98%EC%9B%90-gg-pyeongtaek",
+          "localUrl": "/r/gg-pyeongtaek/services-health-oriental/%EC%A7%80%EC%A0%9C%EC%98%A8%ED%95%9C%EC%9D%98%EC%9B%90-gg-pyeongtaek"
+        },
+        {
+          "cardNo": 3,
+          "id": "b68ac50e-ba13-4455-95ee-37dd5ab04b32",
+          "slug": "미소로한의원-평택-gg-pyeongtaek",
+          "name": "미소로한의원 평택",
+          "aiCount": 6,
+          "aiOutOf": 6,
+          "aiModels": [
+            {
+              "modelId": "anthropic/claude-haiku-5.5",
+              "label": "Claude",
+              "mentions": 3,
+              "meanRank": 4.67
+            },
+            {
+              "modelId": "serpapi/naver-ai-mode",
+              "label": "네이버 AI탭",
+              "mentions": 3,
+              "meanRank": 6
+            },
+            {
+              "modelId": "google/gemini-3.5-flash-lite",
+              "label": "Gemini",
+              "mentions": 2,
+              "meanRank": 2
+            },
+            {
+              "modelId": "openai/gpt-6-luna",
+              "label": "GPT",
+              "mentions": 2,
+              "meanRank": 2
+            },
+            {
+              "modelId": "serpapi/google-ai-overview",
+              "label": "구글 AI 개요",
+              "mentions": 1,
+              "meanRank": 2
+            },
+            {
+              "modelId": "serpapi/naver-ai-overview",
+              "label": "네이버 AI 브리핑",
+              "mentions": 1,
+              "meanRank": 4
+            }
+          ],
+          "mentions": 12,
+          "citations": [
+            {
+              "domain": "modoodoc.com",
+              "count": 2
+            },
+            {
+              "domain": "my-doctor.io",
+              "count": 1
+            },
+            {
+              "domain": "pf.kakao.com",
+              "count": 1
+            }
+          ],
+          "citedAnswers": 1,
+          "weekly": {
+            "available": true,
+            "latestWeek": "2026-12-20",
+            "prevWeek": "2026-12-13",
+            "latestAi": 1,
+            "prevAi": 5,
+            "delta": -4,
+            "summary": "지난주 5개 → 이번 주 1개 AI 언급 (▼4)"
+          },
+          "entityUrl": "https://www.genrank.com/ko-kr/e/%EB%AF%B8%EC%86%8C%EB%A1%9C%ED%95%9C%EC%9D%98%EC%9B%90-%ED%8F%89%ED%83%9D-gg-pyeongtaek",
+          "localUrl": "/r/gg-pyeongtaek/services-health-oriental/%EB%AF%B8%EC%86%8C%EB%A1%9C%ED%95%9C%EC%9D%98%EC%9B%90-%ED%8F%89%ED%83%9D-gg-pyeongtaek"
+        }
+      ]
+    },
+    {
+      "key": "services-health-dermatology",
+      "name": "피부과",
+      "short": "피부과",
+      "group": "active",
+      "published": true,
+      "weeksMeasured": 4,
+      "question": {
+        "slug": "services-health-dermatology--gg-pyeongtaek",
+        "text": "평택 피부과 추천해 줘",
+        "url": "https://www.genrank.com/ko-kr/q/services-health-dermatology--gg-pyeongtaek"
+      },
+      "genrankUrl": "https://www.genrank.com/ko-kr/c/services-health-dermatology/r/gg-pyeongtaek",
+      "genrankCategoryUrl": "https://www.genrank.com/ko-kr/c/services-health-dermatology",
+      "entityTotal": 33,
+      "answeredModels": 6,
+      "panelSize": 6,
+      "window": {
+        "from": "2026-11-29",
+        "to": "2026-12-20"
+      },
+      "places": [
+        {
+          "cardNo": 1,
+          "id": "216f0664-ba85-4405-bc0c-e4516951338e",
+          "slug": "휴먼피부과-평택점-gg-pyeongtaek",
+          "name": "휴먼피부과 평택점",
+          "aiCount": 6,
+          "aiOutOf": 6,
+          "aiModels": [
+            {
+              "modelId": "google/gemini-3.5-flash-lite",
+              "label": "Gemini",
+              "mentions": 4,
+              "meanRank": 1.75
+            },
+            {
+              "modelId": "anthropic/claude-haiku-5.5",
+              "label": "Claude",
+              "mentions": 4,
+              "meanRank": 2
+            },
+            {
+              "modelId": "serpapi/google-ai-overview",
+              "label": "구글 AI 개요",
+              "mentions": 3,
+              "meanRank": 1.33
+            },
+            {
+              "modelId": "openai/gpt-6-luna",
+              "label": "GPT",
+              "mentions": 2,
+              "meanRank": 1.5
+            },
+            {
+              "modelId": "serpapi/naver-ai-overview",
+              "label": "네이버 AI 브리핑",
+              "mentions": 2,
+              "meanRank": 2
+            },
+            {
+              "modelId": "serpapi/naver-ai-mode",
+              "label": "네이버 AI탭",
+              "mentions": 2,
+              "meanRank": 6
+            }
+          ],
+          "mentions": 17,
+          "citations": [
+            {
+              "domain": "my-doctor.io",
+              "count": 5
+            },
+            {
+              "domain": "blog.naver.com",
+              "count": 3
+            },
+            {
+              "domain": "humanpt.co.kr",
+              "count": 2
+            }
+          ],
+          "citedAnswers": 5,
+          "weekly": {
+            "available": true,
+            "latestWeek": "2026-12-20",
+            "prevWeek": "2026-12-13",
+            "latestAi": 5,
+            "prevAi": 6,
+            "delta": -1,
+            "summary": "지난주 6개 → 이번 주 5개 AI 언급 (▼1)"
+          },
+          "entityUrl": "https://www.genrank.com/ko-kr/e/%ED%9C%B4%EB%A8%BC%ED%94%BC%EB%B6%80%EA%B3%BC-%ED%8F%89%ED%83%9D%EC%A0%90-gg-pyeongtaek",
+          "localUrl": "/r/gg-pyeongtaek/services-health-dermatology/%ED%9C%B4%EB%A8%BC%ED%94%BC%EB%B6%80%EA%B3%BC-%ED%8F%89%ED%83%9D%EC%A0%90-gg-pyeongtaek"
+        },
+        {
+          "cardNo": 2,
+          "id": "50d0a77b-b2c2-41e9-8156-c68a6ab5cf7d",
+          "slug": "소사벌-휴먼피부과-gg-pyeongtaek",
+          "name": "소사벌 휴먼피부과",
+          "aiCount": 5,
+          "aiOutOf": 6,
+          "aiModels": [
+            {
+              "modelId": "google/gemini-3.5-flash-lite",
+              "label": "Gemini",
+              "mentions": 4,
+              "meanRank": 1.25
+            },
+            {
+              "modelId": "serpapi/google-ai-overview",
+              "label": "구글 AI 개요",
+              "mentions": 4,
+              "meanRank": 3.25
+            },
+            {
+              "modelId": "anthropic/claude-haiku-5.5",
+              "label": "Claude",
+              "mentions": 4,
+              "meanRank": 4
+            },
+            {
+              "modelId": "openai/gpt-6-luna",
+              "label": "GPT",
+              "mentions": 3,
+              "meanRank": 1.67
+            },
+            {
+              "modelId": "serpapi/naver-ai-mode",
+              "label": "네이버 AI탭",
+              "mentions": 2,
+              "meanRank": 5.5
+            }
+          ],
+          "mentions": 17,
+          "citations": [
+            {
+              "domain": "my-doctor.io",
+              "count": 5
+            },
+            {
+              "domain": "luxme.co.kr",
+              "count": 2
+            },
+            {
+              "domain": "pt.mipretty.co.kr",
+              "count": 2
+            }
+          ],
+          "citedAnswers": 3,
+          "weekly": {
+            "available": true,
+            "latestWeek": "2026-12-20",
+            "prevWeek": "2026-12-13",
+            "latestAi": 3,
+            "prevAi": 5,
+            "delta": -2,
+            "summary": "지난주 5개 → 이번 주 3개 AI 언급 (▼2)"
+          },
+          "entityUrl": "https://www.genrank.com/ko-kr/e/%EC%86%8C%EC%82%AC%EB%B2%8C-%ED%9C%B4%EB%A8%BC%ED%94%BC%EB%B6%80%EA%B3%BC-gg-pyeongtaek",
+          "localUrl": "/r/gg-pyeongtaek/services-health-dermatology/%EC%86%8C%EC%82%AC%EB%B2%8C-%ED%9C%B4%EB%A8%BC%ED%94%BC%EB%B6%80%EA%B3%BC-gg-pyeongtaek"
+        },
+        {
+          "cardNo": 3,
+          "id": "9184d2d4-eebe-4aaa-8975-64b772b3bf6f",
+          "slug": "평택차앤박피부과의원-gg-pyeongtaek",
+          "name": "평택차앤박피부과의원",
+          "aiCount": 5,
+          "aiOutOf": 6,
+          "aiModels": [
+            {
+              "modelId": "anthropic/claude-haiku-5.5",
+              "label": "Claude",
+              "mentions": 4,
+              "meanRank": 5
+            },
+            {
+              "modelId": "openai/gpt-6-luna",
+              "label": "GPT",
+              "mentions": 2,
+              "meanRank": 1.5
+            },
+            {
+              "modelId": "serpapi/google-ai-overview",
+              "label": "구글 AI 개요",
+              "mentions": 2,
+              "meanRank": 2
+            },
+            {
+              "modelId": "google/gemini-3.5-flash-lite",
+              "label": "Gemini",
+              "mentions": 2,
+              "meanRank": 3.5
+            },
+            {
+              "modelId": "serpapi/naver-ai-overview",
+              "label": "네이버 AI 브리핑",
+              "mentions": 1,
+              "meanRank": 2
+            }
+          ],
+          "mentions": 11,
+          "citations": [
+            {
+              "domain": "my-doctor.io",
+              "count": 4
+            },
+            {
+              "domain": "humanpt.co.kr",
+              "count": 2
+            },
+            {
+              "domain": "cnpskin.com",
+              "count": 1
+            }
+          ],
+          "citedAnswers": 3,
+          "weekly": {
+            "available": true,
+            "latestWeek": "2026-12-20",
+            "prevWeek": "2026-12-13",
+            "latestAi": 3,
+            "prevAi": 3,
+            "delta": 0,
+            "summary": "지난주와 같은 3개 AI가 이번 주에도 언급"
+          },
+          "entityUrl": "https://www.genrank.com/ko-kr/e/%ED%8F%89%ED%83%9D%EC%B0%A8%EC%95%A4%EB%B0%95%ED%94%BC%EB%B6%80%EA%B3%BC%EC%9D%98%EC%9B%90-gg-pyeongtaek",
+          "localUrl": "/r/gg-pyeongtaek/services-health-dermatology/%ED%8F%89%ED%83%9D%EC%B0%A8%EC%95%A4%EB%B0%95%ED%94%BC%EB%B6%80%EA%B3%BC%EC%9D%98%EC%9B%90-gg-pyeongtaek"
+        }
+      ]
+    },
+    {
+      "key": "places-campsites",
+      "name": "캠핑장 및 글램핑",
+      "short": "캠핑장·글램핑",
+      "group": "outing",
+      "published": true,
+      "weeksMeasured": 4,
+      "question": {
+        "slug": "places-campsites--gg-pyeongtaek",
+        "text": "평택 캠핑장 추천해 줘",
+        "url": "https://www.genrank.com/ko-kr/q/places-campsites--gg-pyeongtaek"
+      },
+      "genrankUrl": "https://www.genrank.com/ko-kr/c/places-campsites/r/gg-pyeongtaek",
+      "genrankCategoryUrl": "https://www.genrank.com/ko-kr/c/places-campsites",
+      "entityTotal": 34,
+      "answeredModels": 6,
+      "panelSize": 6,
+      "window": {
+        "from": "2026-11-29",
+        "to": "2026-12-20"
+      },
+      "places": [
+        {
+          "cardNo": 1,
+          "id": "bfbe12dd-4e39-479d-85f8-54ff44d6ae0a",
+          "slug": "평택-소풍정원-캠핑장-gg-pyeongtaek",
+          "name": "평택 소풍정원 캠핑장",
+          "aiCount": 6,
+          "aiOutOf": 6,
+          "aiModels": [
+            {
+              "modelId": "serpapi/naver-ai-overview",
+              "label": "네이버 AI 브리핑",
+              "mentions": 4,
+              "meanRank": 1.5
+            },
+            {
+              "modelId": "openai/gpt-6-luna",
+              "label": "GPT",
+              "mentions": 4,
+              "meanRank": 2.5
+            },
+            {
+              "modelId": "anthropic/claude-haiku-5.5",
+              "label": "Claude",
+              "mentions": 4,
+              "meanRank": 3.75
+            },
+            {
+              "modelId": "google/gemini-3.5-flash-lite",
+              "label": "Gemini",
+              "mentions": 3,
+              "meanRank": 2
+            },
+            {
+              "modelId": "serpapi/google-ai-overview",
+              "label": "구글 AI 개요",
+              "mentions": 3,
+              "meanRank": 2.33
+            },
+            {
+              "modelId": "serpapi/naver-ai-mode",
+              "label": "네이버 AI탭",
+              "mentions": 3,
+              "meanRank": 4.67
+            }
+          ],
+          "mentions": 21,
+          "citations": [
+            {
+              "domain": "blog.naver.com",
+              "count": 8
+            },
+            {
+              "domain": "gocamping.or.kr",
+              "count": 5
+            },
+            {
+              "domain": "m.place.naver.com",
+              "count": 5
+            }
+          ],
+          "citedAnswers": 6,
+          "weekly": {
+            "available": true,
+            "latestWeek": "2026-12-20",
+            "prevWeek": "2026-12-13",
+            "latestAi": 6,
+            "prevAi": 3,
+            "delta": 3,
+            "summary": "지난주 3개 → 이번 주 6개 AI 언급 (▲3)"
+          },
+          "entityUrl": "https://www.genrank.com/ko-kr/e/%ED%8F%89%ED%83%9D-%EC%86%8C%ED%92%8D%EC%A0%95%EC%9B%90-%EC%BA%A0%ED%95%91%EC%9E%A5-gg-pyeongtaek",
+          "localUrl": "/r/gg-pyeongtaek/places-campsites/%ED%8F%89%ED%83%9D-%EC%86%8C%ED%92%8D%EC%A0%95%EC%9B%90-%EC%BA%A0%ED%95%91%EC%9E%A5-gg-pyeongtaek"
+        },
+        {
+          "cardNo": 2,
+          "id": "dd918b0e-6a8d-4c59-aca9-c80df1aebc8b",
+          "slug": "내리캠핑장-gg-pyeongtaek",
+          "name": "내리캠핑장",
+          "aiCount": 6,
+          "aiOutOf": 6,
+          "aiModels": [
+            {
+              "modelId": "google/gemini-3.5-flash-lite",
+              "label": "Gemini",
+              "mentions": 4,
+              "meanRank": 1
+            },
+            {
+              "modelId": "serpapi/google-ai-overview",
+              "label": "구글 AI 개요",
+              "mentions": 4,
+              "meanRank": 2
+            },
+            {
+              "modelId": "serpapi/naver-ai-overview",
+              "label": "네이버 AI 브리핑",
+              "mentions": 4,
+              "meanRank": 2.5
+            },
+            {
+              "modelId": "openai/gpt-6-luna",
+              "label": "GPT",
+              "mentions": 3,
+              "meanRank": 1.33
+            },
+            {
+              "modelId": "anthropic/claude-haiku-5.5",
+              "label": "Claude",
+              "mentions": 2,
+              "meanRank": 2.5
+            },
+            {
+              "modelId": "serpapi/naver-ai-mode",
+              "label": "네이버 AI탭",
+              "mentions": 1,
+              "meanRank": 7
+            }
+          ],
+          "mentions": 18,
+          "citations": [
+            {
+              "domain": "blog.naver.com",
+              "count": 8
+            },
+            {
+              "domain": "gocamping.or.kr",
+              "count": 5
+            },
+            {
+              "domain": "youtube.com",
+              "count": 5
+            }
+          ],
+          "citedAnswers": 4,
+          "weekly": {
+            "available": true,
+            "latestWeek": "2026-12-20",
+            "prevWeek": "2026-12-13",
+            "latestAi": 4,
+            "prevAi": 4,
+            "delta": 0,
+            "summary": "지난주와 같은 4개 AI가 이번 주에도 언급"
+          },
+          "entityUrl": "https://www.genrank.com/ko-kr/e/%EB%82%B4%EB%A6%AC%EC%BA%A0%ED%95%91%EC%9E%A5-gg-pyeongtaek",
+          "localUrl": "/r/gg-pyeongtaek/places-campsites/%EB%82%B4%EB%A6%AC%EC%BA%A0%ED%95%91%EC%9E%A5-gg-pyeongtaek"
+        },
+        {
+          "cardNo": 3,
+          "id": "1e813def-7902-425c-a681-1e0bf5912523",
+          "slug": "평택항-국민여가캠핑장-gg-pyeongtaek",
+          "name": "평택항 국민여가캠핑장",
+          "aiCount": 5,
+          "aiOutOf": 6,
+          "aiModels": [
+            {
+              "modelId": "serpapi/google-ai-overview",
+              "label": "구글 AI 개요",
+              "mentions": 4,
+              "meanRank": 1.75
+            },
+            {
+              "modelId": "anthropic/claude-haiku-5.5",
+              "label": "Claude",
+              "mentions": 4,
+              "meanRank": 2
+            },
+            {
+              "modelId": "google/gemini-3.5-flash-lite",
+              "label": "Gemini",
+              "mentions": 3,
+              "meanRank": 3
+            },
+            {
+              "modelId": "openai/gpt-6-luna",
+              "label": "GPT",
+              "mentions": 3,
+              "meanRank": 3
+            },
+            {
+              "modelId": "serpapi/naver-ai-mode",
+              "label": "네이버 AI탭",
+              "mentions": 1,
+              "meanRank": 8
+            }
+          ],
+          "mentions": 15,
+          "citations": [
+            {
+              "domain": "youtube.com",
+              "count": 3
+            },
+            {
+              "domain": "camfit.co.kr",
+              "count": 2
+            },
+            {
+              "domain": "campingtalk.me",
+              "count": 2
+            }
+          ],
+          "citedAnswers": 2,
+          "weekly": {
+            "available": true,
+            "latestWeek": "2026-12-20",
+            "prevWeek": "2026-12-13",
+            "latestAi": 2,
+            "prevAi": 4,
+            "delta": -2,
+            "summary": "지난주 4개 → 이번 주 2개 AI 언급 (▼2)"
+          },
+          "entityUrl": "https://www.genrank.com/ko-kr/e/%ED%8F%89%ED%83%9D%ED%95%AD-%EA%B5%AD%EB%AF%BC%EC%97%AC%EA%B0%80%EC%BA%A0%ED%95%91%EC%9E%A5-gg-pyeongtaek",
+          "localUrl": "/r/gg-pyeongtaek/places-campsites/%ED%8F%89%ED%83%9D%ED%95%AD-%EA%B5%AD%EB%AF%BC%EC%97%AC%EA%B0%80%EC%BA%A0%ED%95%91%EC%9E%A5-gg-pyeongtaek"
+        }
+      ]
+    },
+    {
+      "key": "places-golf-courses",
+      "name": "골프장",
+      "short": "골프장",
+      "group": "outing",
+      "published": true,
+      "weeksMeasured": 4,
+      "question": {
+        "slug": "places-golf-courses--gg-pyeongtaek",
+        "text": "평택 골프장 추천해 줘",
+        "url": "https://www.genrank.com/ko-kr/q/places-golf-courses--gg-pyeongtaek"
+      },
+      "genrankUrl": "https://www.genrank.com/ko-kr/c/places-golf-courses/r/gg-pyeongtaek",
+      "genrankCategoryUrl": "https://www.genrank.com/ko-kr/c/places-golf-courses",
+      "entityTotal": 58,
+      "answeredModels": 6,
+      "panelSize": 6,
+      "window": {
+        "from": "2026-11-29",
+        "to": "2026-12-20"
+      },
+      "places": [
+        {
+          "cardNo": 1,
+          "id": "440ed8b4-4df7-4c94-9879-b22f2f1ec03f",
+          "slug": "서평택골프클럽-gg-pyeongtaek",
+          "name": "서평택골프클럽",
+          "aiCount": 6,
+          "aiOutOf": 6,
+          "aiModels": [
+            {
+              "modelId": "serpapi/google-ai-overview",
+              "label": "구글 AI 개요",
+              "mentions": 4,
+              "meanRank": 1
+            },
+            {
+              "modelId": "serpapi/naver-ai-mode",
+              "label": "네이버 AI탭",
+              "mentions": 4,
+              "meanRank": 1
+            },
+            {
+              "modelId": "anthropic/claude-haiku-5.5",
+              "label": "Claude",
+              "mentions": 4,
+              "meanRank": 1.25
+            },
+            {
+              "modelId": "openai/gpt-6-luna",
+              "label": "GPT",
+              "mentions": 4,
+              "meanRank": 1.75
+            },
+            {
+              "modelId": "google/gemini-3.5-flash-lite",
+              "label": "Gemini",
+              "mentions": 4,
+              "meanRank": 2.25
+            },
+            {
+              "modelId": "serpapi/naver-ai-overview",
+              "label": "네이버 AI 브리핑",
+              "mentions": 4,
+              "meanRank": 3.25
+            }
+          ],
+          "mentions": 24,
+          "citations": [
+            {
+              "domain": "m.place.naver.com",
+              "count": 8
+            },
+            {
+              "domain": "map.naver.com",
+              "count": 8
+            },
+            {
+              "domain": "smallspace2025.com",
+              "count": 4
+            }
+          ],
+          "citedAnswers": 6,
+          "weekly": {
+            "available": true,
+            "latestWeek": "2026-12-20",
+            "prevWeek": "2026-12-13",
+            "latestAi": 6,
+            "prevAi": 6,
+            "delta": 0,
+            "summary": "지난주와 같은 6개 AI가 이번 주에도 언급"
+          },
+          "entityUrl": "https://www.genrank.com/ko-kr/e/%EC%84%9C%ED%8F%89%ED%83%9D%EA%B3%A8%ED%94%84%ED%81%B4%EB%9F%BD-gg-pyeongtaek",
+          "localUrl": "/r/gg-pyeongtaek/places-golf-courses/%EC%84%9C%ED%8F%89%ED%83%9D%EA%B3%A8%ED%94%84%ED%81%B4%EB%9F%BD-gg-pyeongtaek"
+        },
+        {
+          "cardNo": 2,
+          "id": "ef1318db-b98e-40e2-8975-35b209369993",
+          "slug": "동진골프앤피트니스클럽-gg-pyeongtaek",
+          "name": "동진골프앤피트니스클럽",
+          "aiCount": 4,
+          "aiOutOf": 6,
+          "aiModels": [
+            {
+              "modelId": "serpapi/google-ai-overview",
+              "label": "구글 AI 개요",
+              "mentions": 3,
+              "meanRank": 4
+            },
+            {
+              "modelId": "serpapi/naver-ai-overview",
+              "label": "네이버 AI 브리핑",
+              "mentions": 2,
+              "meanRank": 2
+            },
+            {
+              "modelId": "google/gemini-3.5-flash-lite",
+              "label": "Gemini",
+              "mentions": 1,
+              "meanRank": 2
+            },
+            {
+              "modelId": "serpapi/naver-ai-mode",
+              "label": "네이버 AI탭",
+              "mentions": 1,
+              "meanRank": 3
+            }
+          ],
+          "mentions": 7,
+          "citations": [
+            {
+              "domain": "m.place.naver.com",
+              "count": 8
+            },
+            {
+              "domain": "map.naver.com",
+              "count": 8
+            },
+            {
+              "domain": "blog.naver.com",
+              "count": 2
+            }
+          ],
+          "citedAnswers": 4,
+          "weekly": {
+            "available": true,
+            "latestWeek": "2026-12-20",
+            "prevWeek": "2026-12-13",
+            "latestAi": 4,
+            "prevAi": 1,
+            "delta": 3,
+            "summary": "지난주 1개 → 이번 주 4개 AI 언급 (▲3)"
+          },
+          "entityUrl": "https://www.genrank.com/ko-kr/e/%EB%8F%99%EC%A7%84%EA%B3%A8%ED%94%84%EC%95%A4%ED%94%BC%ED%8A%B8%EB%8B%88%EC%8A%A4%ED%81%B4%EB%9F%BD-gg-pyeongtaek",
+          "localUrl": "/r/gg-pyeongtaek/places-golf-courses/%EB%8F%99%EC%A7%84%EA%B3%A8%ED%94%84%EC%95%A4%ED%94%BC%ED%8A%B8%EB%8B%88%EC%8A%A4%ED%81%B4%EB%9F%BD-gg-pyeongtaek"
+        },
+        {
+          "cardNo": 3,
+          "id": "0dc7321a-d48e-4556-93c3-2fd98b732af3",
+          "slug": "평택-해군체력단련장-gg-pyeongtaek",
+          "name": "평택 해군체력단련장",
+          "aiCount": 4,
+          "aiOutOf": 6,
+          "aiModels": [
+            {
+              "modelId": "openai/gpt-6-luna",
+              "label": "GPT",
+              "mentions": 3,
+              "meanRank": 1.67
+            },
+            {
+              "modelId": "google/gemini-3.5-flash-lite",
+              "label": "Gemini",
+              "mentions": 1,
+              "meanRank": 1
+            },
+            {
+              "modelId": "serpapi/naver-ai-overview",
+              "label": "네이버 AI 브리핑",
+              "mentions": 1,
+              "meanRank": 2
+            },
+            {
+              "modelId": "anthropic/claude-haiku-5.5",
+              "label": "Claude",
+              "mentions": 1,
+              "meanRank": 3
+            }
+          ],
+          "mentions": 6,
+          "citations": [
+            {
+              "domain": "golf.wp-kumo.com",
+              "count": 1
+            },
+            {
+              "domain": "korean.visitkorea.or.kr",
+              "count": 1
+            },
+            {
+              "domain": "militarygolf.kr",
+              "count": 1
+            }
+          ],
+          "citedAnswers": 1,
+          "weekly": {
+            "available": true,
+            "latestWeek": "2026-12-20",
+            "prevWeek": "2026-12-13",
+            "latestAi": 1,
+            "prevAi": 2,
+            "delta": -1,
+            "summary": "지난주 2개 → 이번 주 1개 AI 언급 (▼1)"
+          },
+          "entityUrl": "https://www.genrank.com/ko-kr/e/%ED%8F%89%ED%83%9D-%ED%95%B4%EA%B5%B0%EC%B2%B4%EB%A0%A5%EB%8B%A8%EB%A0%A8%EC%9E%A5-gg-pyeongtaek",
+          "localUrl": "/r/gg-pyeongtaek/places-golf-courses/%ED%8F%89%ED%83%9D-%ED%95%B4%EA%B5%B0%EC%B2%B4%EB%A0%A5%EB%8B%A8%EB%A0%A8%EC%9E%A5-gg-pyeongtaek"
+        }
+      ]
+    },
+    {
+      "key": "services-fitness-golf",
+      "name": "골프연습장 및 스크린골프",
+      "short": "스크린골프",
+      "group": "outing",
+      "published": true,
+      "weeksMeasured": 4,
+      "question": {
+        "slug": "services-fitness-golf--gg-pyeongtaek",
+        "text": "평택 스크린골프 추천해 줘",
+        "url": "https://www.genrank.com/ko-kr/q/services-fitness-golf--gg-pyeongtaek"
+      },
+      "genrankUrl": "https://www.genrank.com/ko-kr/c/services-fitness-golf/r/gg-pyeongtaek",
+      "genrankCategoryUrl": "https://www.genrank.com/ko-kr/c/services-fitness-golf",
+      "entityTotal": 56,
+      "answeredModels": 6,
+      "panelSize": 6,
+      "window": {
+        "from": "2026-11-29",
+        "to": "2026-12-20"
+      },
+      "places": [
+        {
+          "cardNo": 1,
+          "id": "44492f58-ddaf-4f08-9936-ace7ff5a1540",
+          "slug": "골프존파크-포승오션점-gg-pyeongtaek",
+          "name": "골프존파크 포승오션점",
+          "aiCount": 5,
+          "aiOutOf": 6,
+          "aiModels": [
+            {
+              "modelId": "serpapi/naver-ai-overview",
+              "label": "네이버 AI 브리핑",
+              "mentions": 3,
+              "meanRank": 1.33
+            },
+            {
+              "modelId": "google/gemini-3.5-flash-lite",
+              "label": "Gemini",
+              "mentions": 3,
+              "meanRank": 5
+            },
+            {
+              "modelId": "serpapi/naver-ai-mode",
+              "label": "네이버 AI탭",
+              "mentions": 2,
+              "meanRank": 3.5
+            },
+            {
+              "modelId": "serpapi/google-ai-overview",
+              "label": "구글 AI 개요",
+              "mentions": 2,
+              "meanRank": 4
+            },
+            {
+              "modelId": "openai/gpt-6-luna",
+              "label": "GPT",
+              "mentions": 1,
+              "meanRank": 4
+            }
+          ],
+          "mentions": 11,
+          "citations": [
+            {
+              "domain": "m.place.naver.com",
+              "count": 10
+            },
+            {
+              "domain": "map.naver.com",
+              "count": 10
+            },
+            {
+              "domain": "blog.naver.com",
+              "count": 3
+            }
+          ],
+          "citedAnswers": 3,
+          "weekly": {
+            "available": true,
+            "latestWeek": "2026-12-20",
+            "prevWeek": "2026-12-13",
+            "latestAi": 3,
+            "prevAi": 2,
+            "delta": 1,
+            "summary": "지난주 2개 → 이번 주 3개 AI 언급 (▲1)"
+          },
+          "entityUrl": "https://www.genrank.com/ko-kr/e/%EA%B3%A8%ED%94%84%EC%A1%B4%ED%8C%8C%ED%81%AC-%ED%8F%AC%EC%8A%B9%EC%98%A4%EC%85%98%EC%A0%90-gg-pyeongtaek",
+          "localUrl": "/r/gg-pyeongtaek/services-fitness-golf/%EA%B3%A8%ED%94%84%EC%A1%B4%ED%8C%8C%ED%81%AC-%ED%8F%AC%EC%8A%B9%EC%98%A4%EC%85%98%EC%A0%90-gg-pyeongtaek"
+        },
+        {
+          "cardNo": 2,
+          "id": "a515238e-8ff2-4ba9-b759-3c149f331192",
+          "slug": "프렌즈스크린-평택청담점-gg-pyeongtaek",
+          "name": "프렌즈스크린 평택청담점",
+          "aiCount": 4,
+          "aiOutOf": 6,
+          "aiModels": [
+            {
+              "modelId": "serpapi/naver-ai-overview",
+              "label": "네이버 AI 브리핑",
+              "mentions": 3,
+              "meanRank": 3.33
+            },
+            {
+              "modelId": "anthropic/claude-haiku-5.5",
+              "label": "Claude",
+              "mentions": 2,
+              "meanRank": 1.5
+            },
+            {
+              "modelId": "google/gemini-3.5-flash-lite",
+              "label": "Gemini",
+              "mentions": 2,
+              "meanRank": 4
+            },
+            {
+              "modelId": "serpapi/google-ai-overview",
+              "label": "구글 AI 개요",
+              "mentions": 1,
+              "meanRank": 2
+            }
+          ],
+          "mentions": 8,
+          "citations": [
+            {
+              "domain": "blog.naver.com",
+              "count": 5
+            },
+            {
+              "domain": "kimcaddie.com",
+              "count": 4
+            },
+            {
+              "domain": "m.blog.naver.com",
+              "count": 3
+            }
+          ],
+          "citedAnswers": 3,
+          "weekly": {
+            "available": true,
+            "latestWeek": "2026-12-20",
+            "prevWeek": "2026-12-13",
+            "latestAi": 3,
+            "prevAi": 2,
+            "delta": 1,
+            "summary": "지난주 2개 → 이번 주 3개 AI 언급 (▲1)"
+          },
+          "entityUrl": "https://www.genrank.com/ko-kr/e/%ED%94%84%EB%A0%8C%EC%A6%88%EC%8A%A4%ED%81%AC%EB%A6%B0-%ED%8F%89%ED%83%9D%EC%B2%AD%EB%8B%B4%EC%A0%90-gg-pyeongtaek",
+          "localUrl": "/r/gg-pyeongtaek/services-fitness-golf/%ED%94%84%EB%A0%8C%EC%A6%88%EC%8A%A4%ED%81%AC%EB%A6%B0-%ED%8F%89%ED%83%9D%EC%B2%AD%EB%8B%B4%EC%A0%90-gg-pyeongtaek"
+        },
+        {
+          "cardNo": 3,
+          "id": "d29e1bea-95eb-4158-996d-0e19a081a4ab",
+          "slug": "골프존파크-고덕하이앤점-gg-pyeongtaek",
+          "name": "골프존파크 고덕하이앤점",
+          "aiCount": 2,
+          "aiOutOf": 6,
+          "aiModels": [
+            {
+              "modelId": "serpapi/naver-ai-overview",
+              "label": "네이버 AI 브리핑",
+              "mentions": 3,
+              "meanRank": 2
+            },
+            {
+              "modelId": "google/gemini-3.5-flash-lite",
+              "label": "Gemini",
+              "mentions": 2,
+              "meanRank": 2
+            }
+          ],
+          "mentions": 5,
+          "citations": [],
+          "citedAnswers": 0,
+          "weekly": {
+            "available": true,
+            "latestWeek": "2026-12-20",
+            "prevWeek": "2026-12-13",
+            "latestAi": 0,
+            "prevAi": 1,
+            "delta": -1,
+            "summary": "이번 주 응답에선 안 보여요 · 지난주 1개 AI가 언급"
+          },
+          "entityUrl": "https://www.genrank.com/ko-kr/e/%EA%B3%A8%ED%94%84%EC%A1%B4%ED%8C%8C%ED%81%AC-%EA%B3%A0%EB%8D%95%ED%95%98%EC%9D%B4%EC%95%A4%EC%A0%90-gg-pyeongtaek",
+          "localUrl": "/r/gg-pyeongtaek/services-fitness-golf/%EA%B3%A8%ED%94%84%EC%A1%B4%ED%8C%8C%ED%81%AC-%EA%B3%A0%EB%8D%95%ED%95%98%EC%9D%B4%EC%95%A4%EC%A0%90-gg-pyeongtaek"
+        }
+      ]
+    },
+    {
+      "key": "services-events-photography",
+      "name": "사진 스튜디오",
+      "short": "사진 스튜디오",
+      "group": "outing",
+      "published": true,
+      "weeksMeasured": 4,
+      "question": {
+        "slug": "services-events-photography--gg-pyeongtaek",
+        "text": "평택 사진관 추천해 줘",
+        "url": "https://www.genrank.com/ko-kr/q/services-events-photography--gg-pyeongtaek"
+      },
+      "genrankUrl": "https://www.genrank.com/ko-kr/c/services-events-photography/r/gg-pyeongtaek",
+      "genrankCategoryUrl": "https://www.genrank.com/ko-kr/c/services-events-photography",
+      "entityTotal": 54,
+      "answeredModels": 6,
+      "panelSize": 6,
+      "window": {
+        "from": "2026-11-29",
+        "to": "2026-12-20"
+      },
+      "places": [
+        {
+          "cardNo": 1,
+          "id": "c65747e1-aa4d-4e36-a5e9-e4f0f427b38b",
+          "slug": "헬로포토-사진관-평택-본점-gg-pyeongtaek",
+          "name": "헬로포토 사진관 평택 본점",
+          "aiCount": 4,
+          "aiOutOf": 6,
+          "aiModels": [
+            {
+              "modelId": "serpapi/google-ai-overview",
+              "label": "구글 AI 개요",
+              "mentions": 4,
+              "meanRank": 1
+            },
+            {
+              "modelId": "serpapi/naver-ai-mode",
+              "label": "네이버 AI탭",
+              "mentions": 4,
+              "meanRank": 2
+            },
+            {
+              "modelId": "anthropic/claude-haiku-5.5",
+              "label": "Claude",
+              "mentions": 3,
+              "meanRank": 1.67
+            },
+            {
+              "modelId": "openai/gpt-6-luna",
+              "label": "GPT",
+              "mentions": 1,
+              "meanRank": 1
+            }
+          ],
+          "mentions": 12,
+          "citations": [
+            {
+              "domain": "m.place.naver.com",
+              "count": 6
+            },
+            {
+              "domain": "map.naver.com",
+              "count": 6
+            },
+            {
+              "domain": "daangn.com",
+              "count": 1
+            }
+          ],
+          "citedAnswers": 3,
+          "weekly": {
+            "available": true,
+            "latestWeek": "2026-12-20",
+            "prevWeek": "2026-12-13",
+            "latestAi": 3,
+            "prevAi": 4,
+            "delta": -1,
+            "summary": "지난주 4개 → 이번 주 3개 AI 언급 (▼1)"
+          },
+          "entityUrl": "https://www.genrank.com/ko-kr/e/%ED%97%AC%EB%A1%9C%ED%8F%AC%ED%86%A0-%EC%82%AC%EC%A7%84%EA%B4%80-%ED%8F%89%ED%83%9D-%EB%B3%B8%EC%A0%90-gg-pyeongtaek",
+          "localUrl": "/r/gg-pyeongtaek/services-events-photography/%ED%97%AC%EB%A1%9C%ED%8F%AC%ED%86%A0-%EC%82%AC%EC%A7%84%EA%B4%80-%ED%8F%89%ED%83%9D-%EB%B3%B8%EC%A0%90-gg-pyeongtaek"
+        },
+        {
+          "cardNo": 2,
+          "id": "01f14a13-58de-455c-b48b-3b9ad2d516f9",
+          "slug": "하울그라피-평택역점-gg-pyeongtaek",
+          "name": "하울그라피 평택역점",
+          "aiCount": 4,
+          "aiOutOf": 6,
+          "aiModels": [
+            {
+              "modelId": "serpapi/naver-ai-overview",
+              "label": "네이버 AI 브리핑",
+              "mentions": 3,
+              "meanRank": 1.33
+            },
+            {
+              "modelId": "anthropic/claude-haiku-5.5",
+              "label": "Claude",
+              "mentions": 2,
+              "meanRank": 4.5
+            },
+            {
+              "modelId": "serpapi/naver-ai-mode",
+              "label": "네이버 AI탭",
+              "mentions": 2,
+              "meanRank": 6.5
+            },
+            {
+              "modelId": "openai/gpt-6-luna",
+              "label": "GPT",
+              "mentions": 1,
+              "meanRank": 2
+            }
+          ],
+          "mentions": 8,
+          "citations": [
+            {
+              "domain": "blog.naver.com",
+              "count": 6
+            }
+          ],
+          "citedAnswers": 1,
+          "weekly": {
+            "available": true,
+            "latestWeek": "2026-12-20",
+            "prevWeek": "2026-12-13",
+            "latestAi": 1,
+            "prevAi": 3,
+            "delta": -2,
+            "summary": "지난주 3개 → 이번 주 1개 AI 언급 (▼2)"
+          },
+          "entityUrl": "https://www.genrank.com/ko-kr/e/%ED%95%98%EC%9A%B8%EA%B7%B8%EB%9D%BC%ED%94%BC-%ED%8F%89%ED%83%9D%EC%97%AD%EC%A0%90-gg-pyeongtaek",
+          "localUrl": "/r/gg-pyeongtaek/services-events-photography/%ED%95%98%EC%9A%B8%EA%B7%B8%EB%9D%BC%ED%94%BC-%ED%8F%89%ED%83%9D%EC%97%AD%EC%A0%90-gg-pyeongtaek"
+        },
+        {
+          "cardNo": 3,
+          "id": "ed877b4b-5bcd-4601-8516-826b4353009c",
+          "slug": "새로나스튜디오-gg-pyeongtaek",
+          "name": "새로나스튜디오",
+          "aiCount": 5,
+          "aiOutOf": 6,
+          "aiModels": [
+            {
+              "modelId": "serpapi/google-ai-overview",
+              "label": "구글 AI 개요",
+              "mentions": 4,
+              "meanRank": 3.25
+            },
+            {
+              "modelId": "google/gemini-3.5-flash-lite",
+              "label": "Gemini",
+              "mentions": 3,
+              "meanRank": 2.33
+            },
+            {
+              "modelId": "serpapi/naver-ai-mode",
+              "label": "네이버 AI탭",
+              "mentions": 3,
+              "meanRank": 6.33
+            },
+            {
+              "modelId": "anthropic/claude-haiku-5.5",
+              "label": "Claude",
+              "mentions": 2,
+              "meanRank": 2.5
+            },
+            {
+              "modelId": "openai/gpt-6-luna",
+              "label": "GPT",
+              "mentions": 1,
+              "meanRank": 1
+            }
+          ],
+          "mentions": 13,
+          "citations": [
+            {
+              "domain": "filmconnect.co.kr",
+              "count": 4
+            },
+            {
+              "domain": "daangn.com",
+              "count": 1
+            },
+            {
+              "domain": "facebook.com",
+              "count": 1
+            }
+          ],
+          "citedAnswers": 3,
+          "weekly": {
+            "available": true,
+            "latestWeek": "2026-12-20",
+            "prevWeek": "2026-12-13",
+            "latestAi": 3,
+            "prevAi": 3,
+            "delta": 0,
+            "summary": "지난주와 같은 3개 AI가 이번 주에도 언급"
+          },
+          "entityUrl": "https://www.genrank.com/ko-kr/e/%EC%83%88%EB%A1%9C%EB%82%98%EC%8A%A4%ED%8A%9C%EB%94%94%EC%98%A4-gg-pyeongtaek",
+          "localUrl": "/r/gg-pyeongtaek/services-events-photography/%EC%83%88%EB%A1%9C%EB%82%98%EC%8A%A4%ED%8A%9C%EB%94%94%EC%98%A4-gg-pyeongtaek"
+        }
+      ]
+    },
+    {
+      "key": "services-events-florists",
+      "name": "꽃집",
+      "short": "꽃집",
+      "group": "outing",
+      "published": true,
+      "weeksMeasured": 4,
+      "question": {
+        "slug": "services-events-florists--gg-pyeongtaek",
+        "text": "평택 꽃집 추천해 줘",
+        "url": "https://www.genrank.com/ko-kr/q/services-events-florists--gg-pyeongtaek"
+      },
+      "genrankUrl": "https://www.genrank.com/ko-kr/c/services-events-florists/r/gg-pyeongtaek",
+      "genrankCategoryUrl": "https://www.genrank.com/ko-kr/c/services-events-florists",
+      "entityTotal": 59,
+      "answeredModels": 6,
+      "panelSize": 6,
+      "window": {
+        "from": "2026-11-29",
+        "to": "2026-12-20"
+      },
+      "places": [
+        {
+          "cardNo": 1,
+          "id": "7b72bc35-68b9-43aa-b41a-4bee665a7497",
+          "slug": "푸릇한-gg-pyeongtaek",
+          "name": "푸릇한",
+          "aiCount": 6,
+          "aiOutOf": 6,
+          "aiModels": [
+            {
+              "modelId": "google/gemini-3.5-flash-lite",
+              "label": "Gemini",
+              "mentions": 3,
+              "meanRank": 1.67
+            },
+            {
+              "modelId": "serpapi/naver-ai-overview",
+              "label": "네이버 AI 브리핑",
+              "mentions": 3,
+              "meanRank": 4
+            },
+            {
+              "modelId": "serpapi/naver-ai-mode",
+              "label": "네이버 AI탭",
+              "mentions": 3,
+              "meanRank": 8.33
+            },
+            {
+              "modelId": "serpapi/google-ai-overview",
+              "label": "구글 AI 개요",
+              "mentions": 2,
+              "meanRank": 8.5
+            },
+            {
+              "modelId": "openai/gpt-6-luna",
+              "label": "GPT",
+              "mentions": 1,
+              "meanRank": 2
+            },
+            {
+              "modelId": "anthropic/claude-haiku-5.5",
+              "label": "Claude",
+              "mentions": 1,
+              "meanRank": 3
+            }
+          ],
+          "mentions": 13,
+          "citations": [
+            {
+              "domain": "daangn.com",
+              "count": 4
+            },
+            {
+              "domain": "instagram.com",
+              "count": 2
+            },
+            {
+              "domain": "blog.naver.com",
+              "count": 1
+            }
+          ],
+          "citedAnswers": 2,
+          "weekly": {
+            "available": true,
+            "latestWeek": "2026-12-20",
+            "prevWeek": "2026-12-13",
+            "latestAi": 2,
+            "prevAi": 4,
+            "delta": -2,
+            "summary": "지난주 4개 → 이번 주 2개 AI 언급 (▼2)"
+          },
+          "entityUrl": "https://www.genrank.com/ko-kr/e/%ED%91%B8%EB%A6%87%ED%95%9C-gg-pyeongtaek",
+          "localUrl": "/r/gg-pyeongtaek/services-events-florists/%ED%91%B8%EB%A6%87%ED%95%9C-gg-pyeongtaek"
+        },
+        {
+          "cardNo": 2,
+          "id": "f5bb38f3-f410-4090-8de6-88b15cfb3ede",
+          "slug": "나무-플라워-앤-플랜트-gg-pyeongtaek",
+          "name": "나무 플라워 앤 플랜트",
+          "aiCount": 3,
+          "aiOutOf": 6,
+          "aiModels": [
+            {
+              "modelId": "serpapi/naver-ai-mode",
+              "label": "네이버 AI탭",
+              "mentions": 4,
+              "meanRank": 3.75
+            },
+            {
+              "modelId": "serpapi/naver-ai-overview",
+              "label": "네이버 AI 브리핑",
+              "mentions": 3,
+              "meanRank": 2.67
+            },
+            {
+              "modelId": "openai/gpt-6-luna",
+              "label": "GPT",
+              "mentions": 2,
+              "meanRank": 3.5
+            }
+          ],
+          "mentions": 9,
+          "citations": [
+            {
+              "domain": "m.place.naver.com",
+              "count": 3
+            },
+            {
+              "domain": "map.naver.com",
+              "count": 3
+            }
+          ],
+          "citedAnswers": 1,
+          "weekly": {
+            "available": true,
+            "latestWeek": "2026-12-20",
+            "prevWeek": "2026-12-13",
+            "latestAi": 1,
+            "prevAi": 3,
+            "delta": -2,
+            "summary": "지난주 3개 → 이번 주 1개 AI 언급 (▼2)"
+          },
+          "entityUrl": "https://www.genrank.com/ko-kr/e/%EB%82%98%EB%AC%B4-%ED%94%8C%EB%9D%BC%EC%9B%8C-%EC%95%A4-%ED%94%8C%EB%9E%9C%ED%8A%B8-gg-pyeongtaek",
+          "localUrl": "/r/gg-pyeongtaek/services-events-florists/%EB%82%98%EB%AC%B4-%ED%94%8C%EB%9D%BC%EC%9B%8C-%EC%95%A4-%ED%94%8C%EB%9E%9C%ED%8A%B8-gg-pyeongtaek"
+        },
+        {
+          "cardNo": 3,
+          "id": "3f4eb32a-5adb-4da5-aee6-1b4a3c954444",
+          "slug": "자뎅드로즈-gg-pyeongtaek",
+          "name": "자뎅드로즈",
+          "aiCount": 4,
+          "aiOutOf": 6,
+          "aiModels": [
+            {
+              "modelId": "serpapi/naver-ai-overview",
+              "label": "네이버 AI 브리핑",
+              "mentions": 3,
+              "meanRank": 3.33
+            },
+            {
+              "modelId": "openai/gpt-6-luna",
+              "label": "GPT",
+              "mentions": 2,
+              "meanRank": 4.5
+            },
+            {
+              "modelId": "serpapi/google-ai-overview",
+              "label": "구글 AI 개요",
+              "mentions": 2,
+              "meanRank": 4.5
+            },
+            {
+              "modelId": "serpapi/naver-ai-mode",
+              "label": "네이버 AI탭",
+              "mentions": 1,
+              "meanRank": 2
+            }
+          ],
+          "mentions": 8,
+          "citations": [
+            {
+              "domain": "blog.naver.com",
+              "count": 9
+            },
+            {
+              "domain": "instagram.com",
+              "count": 2
+            },
+            {
+              "domain": "margarita-room.tistory.com",
+              "count": 1
+            }
+          ],
+          "citedAnswers": 2,
+          "weekly": {
+            "available": true,
+            "latestWeek": "2026-12-20",
+            "prevWeek": "2026-12-13",
+            "latestAi": 2,
+            "prevAi": 2,
+            "delta": 0,
+            "summary": "지난주와 같은 2개 AI가 이번 주에도 언급"
+          },
+          "entityUrl": "https://www.genrank.com/ko-kr/e/%EC%9E%90%EB%8E%85%EB%93%9C%EB%A1%9C%EC%A6%88-gg-pyeongtaek",
+          "localUrl": "/r/gg-pyeongtaek/services-events-florists/%EC%9E%90%EB%8E%85%EB%93%9C%EB%A1%9C%EC%A6%88-gg-pyeongtaek"
+        }
+      ]
+    },
+    {
+      "key": "services-education-art",
+      "name": "미술학원",
+      "short": "미술학원",
+      "group": "outing",
+      "published": true,
+      "weeksMeasured": 4,
+      "question": {
+        "slug": "services-education-art--gg-pyeongtaek",
+        "text": "평택 미술학원 추천해 줘",
+        "url": "https://www.genrank.com/ko-kr/q/services-education-art--gg-pyeongtaek"
+      },
+      "genrankUrl": "https://www.genrank.com/ko-kr/c/services-education-art/r/gg-pyeongtaek",
+      "genrankCategoryUrl": "https://www.genrank.com/ko-kr/c/services-education-art",
+      "entityTotal": 64,
+      "answeredModels": 6,
+      "panelSize": 6,
+      "window": {
+        "from": "2026-11-29",
+        "to": "2026-12-20"
+      },
+      "places": [
+        {
+          "cardNo": 1,
+          "id": "b6b79b32-1fe3-4885-b2ea-186e0a611ebb",
+          "slug": "아이엠미술학원-gg-pyeongtaek",
+          "name": "아이엠미술학원",
+          "aiCount": 4,
+          "aiOutOf": 6,
+          "aiModels": [
+            {
+              "modelId": "anthropic/claude-haiku-5.5",
+              "label": "Claude",
+              "mentions": 4,
+              "meanRank": 1
+            },
+            {
+              "modelId": "serpapi/naver-ai-mode",
+              "label": "네이버 AI탭",
+              "mentions": 4,
+              "meanRank": 2
+            },
+            {
+              "modelId": "serpapi/google-ai-overview",
+              "label": "구글 AI 개요",
+              "mentions": 3,
+              "meanRank": 1.67
+            },
+            {
+              "modelId": "openai/gpt-6-luna",
+              "label": "GPT",
+              "mentions": 1,
+              "meanRank": 3
+            }
+          ],
+          "mentions": 12,
+          "citations": [
+            {
+              "domain": "m.place.naver.com",
+              "count": 10
+            },
+            {
+              "domain": "map.naver.com",
+              "count": 10
+            },
+            {
+              "domain": "artndesign.com",
+              "count": 3
+            }
+          ],
+          "citedAnswers": 4,
+          "weekly": {
+            "available": true,
+            "latestWeek": "2026-12-20",
+            "prevWeek": "2026-12-13",
+            "latestAi": 4,
+            "prevAi": 2,
+            "delta": 2,
+            "summary": "지난주 2개 → 이번 주 4개 AI 언급 (▲2)"
+          },
+          "entityUrl": "https://www.genrank.com/ko-kr/e/%EC%95%84%EC%9D%B4%EC%97%A0%EB%AF%B8%EC%88%A0%ED%95%99%EC%9B%90-gg-pyeongtaek",
+          "localUrl": "/r/gg-pyeongtaek/services-education-art/%EC%95%84%EC%9D%B4%EC%97%A0%EB%AF%B8%EC%88%A0%ED%95%99%EC%9B%90-gg-pyeongtaek"
+        },
+        {
+          "cardNo": 2,
+          "id": "6083f6b6-db42-4dd0-bbce-9b0fb453c982",
+          "slug": "하이컬러미술학원-gg-pyeongtaek",
+          "name": "하이컬러미술학원",
+          "aiCount": 2,
+          "aiOutOf": 6,
+          "aiModels": [
+            {
+              "modelId": "serpapi/naver-ai-overview",
+              "label": "네이버 AI 브리핑",
+              "mentions": 4,
+              "meanRank": 1.5
+            },
+            {
+              "modelId": "serpapi/naver-ai-mode",
+              "label": "네이버 AI탭",
+              "mentions": 2,
+              "meanRank": 8
+            }
+          ],
+          "mentions": 6,
+          "citations": [
+            {
+              "domain": "m.place.naver.com",
+              "count": 10
+            },
+            {
+              "domain": "map.naver.com",
+              "count": 10
+            },
+            {
+              "domain": "blog.naver.com",
+              "count": 5
+            }
+          ],
+          "citedAnswers": 2,
+          "weekly": {
+            "available": true,
+            "latestWeek": "2026-12-20",
+            "prevWeek": "2026-12-13",
+            "latestAi": 2,
+            "prevAi": 2,
+            "delta": 0,
+            "summary": "지난주와 같은 2개 AI가 이번 주에도 언급"
+          },
+          "entityUrl": "https://www.genrank.com/ko-kr/e/%ED%95%98%EC%9D%B4%EC%BB%AC%EB%9F%AC%EB%AF%B8%EC%88%A0%ED%95%99%EC%9B%90-gg-pyeongtaek",
+          "localUrl": "/r/gg-pyeongtaek/services-education-art/%ED%95%98%EC%9D%B4%EC%BB%AC%EB%9F%AC%EB%AF%B8%EC%88%A0%ED%95%99%EC%9B%90-gg-pyeongtaek"
+        },
+        {
+          "cardNo": 3,
+          "id": "3f87432e-e520-4e33-babd-59d377189416",
+          "slug": "문아트-미술교습소-gg-pyeongtaek",
+          "name": "문아트 미술교습소",
+          "aiCount": 3,
+          "aiOutOf": 6,
+          "aiModels": [
+            {
+              "modelId": "serpapi/google-ai-overview",
+              "label": "구글 AI 개요",
+              "mentions": 3,
+              "meanRank": 4.33
+            },
+            {
+              "modelId": "openai/gpt-6-luna",
+              "label": "GPT",
+              "mentions": 2,
+              "meanRank": 2.5
+            },
+            {
+              "modelId": "serpapi/naver-ai-overview",
+              "label": "네이버 AI 브리핑",
+              "mentions": 2,
+              "meanRank": 3.5
+            }
+          ],
+          "mentions": 7,
+          "citations": [
+            {
+              "domain": "cncart.co.kr",
+              "count": 2
+            },
+            {
+              "domain": "instagram.com",
+              "count": 2
+            },
+            {
+              "domain": "academy.hakwonsin.co.kr",
+              "count": 1
+            }
+          ],
+          "citedAnswers": 2,
+          "weekly": {
+            "available": true,
+            "latestWeek": "2026-12-20",
+            "prevWeek": "2026-12-13",
+            "latestAi": 2,
+            "prevAi": 1,
+            "delta": 1,
+            "summary": "지난주 1개 → 이번 주 2개 AI 언급 (▲1)"
+          },
+          "entityUrl": "https://www.genrank.com/ko-kr/e/%EB%AC%B8%EC%95%84%ED%8A%B8-%EB%AF%B8%EC%88%A0%EA%B5%90%EC%8A%B5%EC%86%8C-gg-pyeongtaek",
+          "localUrl": "/r/gg-pyeongtaek/services-education-art/%EB%AC%B8%EC%95%84%ED%8A%B8-%EB%AF%B8%EC%88%A0%EA%B5%90%EC%8A%B5%EC%86%8C-gg-pyeongtaek"
+        }
+      ]
+    },
+    {
+      "key": "services-pets-grooming",
+      "name": "반려동물 미용",
+      "short": "반려동물 미용",
+      "group": "life",
+      "published": true,
+      "weeksMeasured": 4,
+      "question": {
+        "slug": "services-pets-grooming--gg-pyeongtaek",
+        "text": "평택 애견미용 추천해 줘",
+        "url": "https://www.genrank.com/ko-kr/q/services-pets-grooming--gg-pyeongtaek"
+      },
+      "genrankUrl": "https://www.genrank.com/ko-kr/c/services-pets-grooming/r/gg-pyeongtaek",
+      "genrankCategoryUrl": "https://www.genrank.com/ko-kr/c/services-pets-grooming",
+      "entityTotal": 66,
+      "answeredModels": 6,
+      "panelSize": 6,
+      "window": {
+        "from": "2026-11-29",
+        "to": "2026-12-20"
+      },
+      "places": [
+        {
+          "cardNo": 1,
+          "id": "1ea8cd06-af67-42d5-9005-c8336cec4aab",
+          "slug": "샤네리-gg-pyeongtaek",
+          "name": "샤네리",
+          "aiCount": 6,
+          "aiOutOf": 6,
+          "aiModels": [
+            {
+              "modelId": "serpapi/naver-ai-overview",
+              "label": "네이버 AI 브리핑",
+              "mentions": 4,
+              "meanRank": 1.75
+            },
+            {
+              "modelId": "google/gemini-3.5-flash-lite",
+              "label": "Gemini",
+              "mentions": 2,
+              "meanRank": 1
+            },
+            {
+              "modelId": "openai/gpt-6-luna",
+              "label": "GPT",
+              "mentions": 2,
+              "meanRank": 2
+            },
+            {
+              "modelId": "serpapi/google-ai-overview",
+              "label": "구글 AI 개요",
+              "mentions": 2,
+              "meanRank": 2
+            },
+            {
+              "modelId": "serpapi/naver-ai-mode",
+              "label": "네이버 AI탭",
+              "mentions": 2,
+              "meanRank": 8
+            },
+            {
+              "modelId": "anthropic/claude-haiku-5.5",
+              "label": "Claude",
+              "mentions": 1,
+              "meanRank": 3
+            }
+          ],
+          "mentions": 13,
+          "citations": [
+            {
+              "domain": "blog.naver.com",
+              "count": 6
+            },
+            {
+              "domain": "daangn.com",
+              "count": 3
+            },
+            {
+              "domain": "meongsiljang.com",
+              "count": 2
+            }
+          ],
+          "citedAnswers": 3,
+          "weekly": {
+            "available": true,
+            "latestWeek": "2026-12-20",
+            "prevWeek": "2026-12-13",
+            "latestAi": 3,
+            "prevAi": 5,
+            "delta": -2,
+            "summary": "지난주 5개 → 이번 주 3개 AI 언급 (▼2)"
+          },
+          "entityUrl": "https://www.genrank.com/ko-kr/e/%EC%83%A4%EB%84%A4%EB%A6%AC-gg-pyeongtaek",
+          "localUrl": "/r/gg-pyeongtaek/services-pets-grooming/%EC%83%A4%EB%84%A4%EB%A6%AC-gg-pyeongtaek"
+        },
+        {
+          "cardNo": 2,
+          "id": "44e5167d-b3b8-4e5a-9341-185a4a74c84a",
+          "slug": "멍브라운-gg-pyeongtaek",
+          "name": "멍브라운",
+          "aiCount": 4,
+          "aiOutOf": 6,
+          "aiModels": [
+            {
+              "modelId": "google/gemini-3.5-flash-lite",
+              "label": "Gemini",
+              "mentions": 4,
+              "meanRank": 3
+            },
+            {
+              "modelId": "serpapi/google-ai-overview",
+              "label": "구글 AI 개요",
+              "mentions": 3,
+              "meanRank": 3
+            },
+            {
+              "modelId": "serpapi/naver-ai-mode",
+              "label": "네이버 AI탭",
+              "mentions": 2,
+              "meanRank": 3.5
+            },
+            {
+              "modelId": "serpapi/naver-ai-overview",
+              "label": "네이버 AI 브리핑",
+              "mentions": 1,
+              "meanRank": 7
+            }
+          ],
+          "mentions": 10,
+          "citations": [
+            {
+              "domain": "bemypet.kr",
+              "count": 1
+            },
+            {
+              "domain": "pf.kakao.com",
+              "count": 1
+            },
+            {
+              "domain": "pirilalla.tistory.com",
+              "count": 1
+            }
+          ],
+          "citedAnswers": 1,
+          "weekly": {
+            "available": true,
+            "latestWeek": "2026-12-20",
+            "prevWeek": "2026-12-13",
+            "latestAi": 1,
+            "prevAi": 4,
+            "delta": -3,
+            "summary": "지난주 4개 → 이번 주 1개 AI 언급 (▼3)"
+          },
+          "entityUrl": "https://www.genrank.com/ko-kr/e/%EB%A9%8D%EB%B8%8C%EB%9D%BC%EC%9A%B4-gg-pyeongtaek",
+          "localUrl": "/r/gg-pyeongtaek/services-pets-grooming/%EB%A9%8D%EB%B8%8C%EB%9D%BC%EC%9A%B4-gg-pyeongtaek"
+        },
+        {
+          "cardNo": 3,
+          "id": "9323e7d0-284e-4fbe-9a43-31db7702ed2e",
+          "slug": "동그리아-gg-pyeongtaek",
+          "name": "동그리아",
+          "aiCount": 2,
+          "aiOutOf": 6,
+          "aiModels": [
+            {
+              "modelId": "serpapi/google-ai-overview",
+              "label": "구글 AI 개요",
+              "mentions": 3,
+              "meanRank": 2.67
+            },
+            {
+              "modelId": "serpapi/naver-ai-overview",
+              "label": "네이버 AI 브리핑",
+              "mentions": 2,
+              "meanRank": 1
+            }
+          ],
+          "mentions": 5,
+          "citations": [
+            {
+              "domain": "blog.naver.com",
+              "count": 7
+            },
+            {
+              "domain": "instagram.com",
+              "count": 3
+            },
+            {
+              "domain": "m.blog.naver.com",
+              "count": 1
+            }
+          ],
+          "citedAnswers": 2,
+          "weekly": {
+            "available": true,
+            "latestWeek": "2026-12-20",
+            "prevWeek": "2026-12-13",
+            "latestAi": 2,
+            "prevAi": 2,
+            "delta": 0,
+            "summary": "지난주와 같은 2개 AI가 이번 주에도 언급"
+          },
+          "entityUrl": "https://www.genrank.com/ko-kr/e/%EB%8F%99%EA%B7%B8%EB%A6%AC%EC%95%84-gg-pyeongtaek",
+          "localUrl": "/r/gg-pyeongtaek/services-pets-grooming/%EB%8F%99%EA%B7%B8%EB%A6%AC%EC%95%84-gg-pyeongtaek"
+        }
+      ]
+    },
+    {
+      "key": "services-pets-vets",
+      "name": "동물병원",
+      "short": "동물병원",
+      "group": "life",
+      "published": true,
+      "weeksMeasured": 4,
+      "question": {
+        "slug": "services-pets-vets--gg-pyeongtaek",
+        "text": "평택 동물병원 추천해 줘",
+        "url": "https://www.genrank.com/ko-kr/q/services-pets-vets--gg-pyeongtaek"
+      },
+      "genrankUrl": "https://www.genrank.com/ko-kr/c/services-pets-vets/r/gg-pyeongtaek",
+      "genrankCategoryUrl": "https://www.genrank.com/ko-kr/c/services-pets-vets",
+      "entityTotal": 29,
+      "answeredModels": 6,
+      "panelSize": 6,
+      "window": {
+        "from": "2026-11-29",
+        "to": "2026-12-20"
+      },
+      "places": [
+        {
+          "cardNo": 1,
+          "id": "15532f23-51f8-417a-945e-c9402c0db532",
+          "slug": "24시-라움동물의료센터-gg-pyeongtaek",
+          "name": "24시 라움동물의료센터",
+          "aiCount": 6,
+          "aiOutOf": 6,
+          "aiModels": [
+            {
+              "modelId": "google/gemini-3.5-flash-lite",
+              "label": "Gemini",
+              "mentions": 4,
+              "meanRank": 1
+            },
+            {
+              "modelId": "serpapi/google-ai-overview",
+              "label": "구글 AI 개요",
+              "mentions": 4,
+              "meanRank": 1.5
+            },
+            {
+              "modelId": "openai/gpt-6-luna",
+              "label": "GPT",
+              "mentions": 4,
+              "meanRank": 2.25
+            },
+            {
+              "modelId": "serpapi/naver-ai-overview",
+              "label": "네이버 AI 브리핑",
+              "mentions": 4,
+              "meanRank": 2.25
+            },
+            {
+              "modelId": "serpapi/naver-ai-mode",
+              "label": "네이버 AI탭",
+              "mentions": 4,
+              "meanRank": 3
+            },
+            {
+              "modelId": "anthropic/claude-haiku-5.5",
+              "label": "Claude",
+              "mentions": 3,
+              "meanRank": 1.67
+            }
+          ],
+          "mentions": 23,
+          "citations": [
+            {
+              "domain": "m.place.naver.com",
+              "count": 10
+            },
+            {
+              "domain": "map.naver.com",
+              "count": 10
+            },
+            {
+              "domain": "blog.naver.com",
+              "count": 4
+            }
+          ],
+          "citedAnswers": 6,
+          "weekly": {
+            "available": true,
+            "latestWeek": "2026-12-20",
+            "prevWeek": "2026-12-13",
+            "latestAi": 6,
+            "prevAi": 6,
+            "delta": 0,
+            "summary": "지난주와 같은 6개 AI가 이번 주에도 언급"
+          },
+          "entityUrl": "https://www.genrank.com/ko-kr/e/24%EC%8B%9C-%EB%9D%BC%EC%9B%80%EB%8F%99%EB%AC%BC%EC%9D%98%EB%A3%8C%EC%84%BC%ED%84%B0-gg-pyeongtaek",
+          "localUrl": "/r/gg-pyeongtaek/services-pets-vets/24%EC%8B%9C-%EB%9D%BC%EC%9B%80%EB%8F%99%EB%AC%BC%EC%9D%98%EB%A3%8C%EC%84%BC%ED%84%B0-gg-pyeongtaek"
+        },
+        {
+          "cardNo": 2,
+          "id": "bbe395b6-9dbb-485c-a975-8960755832a5",
+          "slug": "24시고덕동물의료센터-gg-pyeongtaek",
+          "name": "24시고덕동물의료센터",
+          "aiCount": 6,
+          "aiOutOf": 6,
+          "aiModels": [
+            {
+              "modelId": "serpapi/google-ai-overview",
+              "label": "구글 AI 개요",
+              "mentions": 4,
+              "meanRank": 2.25
+            },
+            {
+              "modelId": "google/gemini-3.5-flash-lite",
+              "label": "Gemini",
+              "mentions": 4,
+              "meanRank": 2.5
+            },
+            {
+              "modelId": "anthropic/claude-haiku-5.5",
+              "label": "Claude",
+              "mentions": 3,
+              "meanRank": 3.33
+            },
+            {
+              "modelId": "serpapi/naver-ai-mode",
+              "label": "네이버 AI탭",
+              "mentions": 3,
+              "meanRank": 6.67
+            },
+            {
+              "modelId": "openai/gpt-6-luna",
+              "label": "GPT",
+              "mentions": 2,
+              "meanRank": 1
+            },
+            {
+              "modelId": "serpapi/naver-ai-overview",
+              "label": "네이버 AI 브리핑",
+              "mentions": 2,
+              "meanRank": 2.5
+            }
+          ],
+          "mentions": 18,
+          "citations": [
+            {
+              "domain": "m.place.naver.com",
+              "count": 10
+            },
+            {
+              "domain": "map.naver.com",
+              "count": 10
+            },
+            {
+              "domain": "blog.naver.com",
+              "count": 4
+            }
+          ],
+          "citedAnswers": 5,
+          "weekly": {
+            "available": true,
+            "latestWeek": "2026-12-20",
+            "prevWeek": "2026-12-13",
+            "latestAi": 5,
+            "prevAi": 4,
+            "delta": 1,
+            "summary": "지난주 4개 → 이번 주 5개 AI 언급 (▲1)"
+          },
+          "entityUrl": "https://www.genrank.com/ko-kr/e/24%EC%8B%9C%EA%B3%A0%EB%8D%95%EB%8F%99%EB%AC%BC%EC%9D%98%EB%A3%8C%EC%84%BC%ED%84%B0-gg-pyeongtaek",
+          "localUrl": "/r/gg-pyeongtaek/services-pets-vets/24%EC%8B%9C%EA%B3%A0%EB%8D%95%EB%8F%99%EB%AC%BC%EC%9D%98%EB%A3%8C%EC%84%BC%ED%84%B0-gg-pyeongtaek"
+        },
+        {
+          "cardNo": 3,
+          "id": "907c52f8-dd3b-4b16-9e96-85026c01ec22",
+          "slug": "24시-지제동물의료센터-gg-pyeongtaek",
+          "name": "24시 지제동물의료센터",
+          "aiCount": 6,
+          "aiOutOf": 6,
+          "aiModels": [
+            {
+              "modelId": "serpapi/naver-ai-overview",
+              "label": "네이버 AI 브리핑",
+              "mentions": 4,
+              "meanRank": 2.25
+            },
+            {
+              "modelId": "openai/gpt-6-luna",
+              "label": "GPT",
+              "mentions": 3,
+              "meanRank": 3
+            },
+            {
+              "modelId": "anthropic/claude-haiku-5.5",
+              "label": "Claude",
+              "mentions": 2,
+              "meanRank": 3.5
+            },
+            {
+              "modelId": "serpapi/naver-ai-mode",
+              "label": "네이버 AI탭",
+              "mentions": 2,
+              "meanRank": 4.5
+            },
+            {
+              "modelId": "google/gemini-3.5-flash-lite",
+              "label": "Gemini",
+              "mentions": 1,
+              "meanRank": 2
+            },
+            {
+              "modelId": "serpapi/google-ai-overview",
+              "label": "구글 AI 개요",
+              "mentions": 1,
+              "meanRank": 3
+            }
+          ],
+          "mentions": 13,
+          "citations": [
+            {
+              "domain": "m.place.naver.com",
+              "count": 10
+            },
+            {
+              "domain": "map.naver.com",
+              "count": 10
+            },
+            {
+              "domain": "daangn.com",
+              "count": 3
+            }
+          ],
+          "citedAnswers": 3,
+          "weekly": {
+            "available": true,
+            "latestWeek": "2026-12-20",
+            "prevWeek": "2026-12-13",
+            "latestAi": 3,
+            "prevAi": 2,
+            "delta": 1,
+            "summary": "지난주 2개 → 이번 주 3개 AI 언급 (▲1)"
+          },
+          "entityUrl": "https://www.genrank.com/ko-kr/e/24%EC%8B%9C-%EC%A7%80%EC%A0%9C%EB%8F%99%EB%AC%BC%EC%9D%98%EB%A3%8C%EC%84%BC%ED%84%B0-gg-pyeongtaek",
+          "localUrl": "/r/gg-pyeongtaek/services-pets-vets/24%EC%8B%9C-%EC%A7%80%EC%A0%9C%EB%8F%99%EB%AC%BC%EC%9D%98%EB%A3%8C%EC%84%BC%ED%84%B0-gg-pyeongtaek"
+        }
+      ]
+    },
+    {
+      "key": "services-auto-wash",
+      "name": "세차 및 디테일링",
+      "short": "세차·디테일링",
+      "group": "life",
+      "published": true,
+      "weeksMeasured": 4,
+      "question": {
+        "slug": "services-auto-wash--gg-pyeongtaek",
+        "text": "평택 세차장 추천해 줘",
+        "url": "https://www.genrank.com/ko-kr/q/services-auto-wash--gg-pyeongtaek"
+      },
+      "genrankUrl": "https://www.genrank.com/ko-kr/c/services-auto-wash/r/gg-pyeongtaek",
+      "genrankCategoryUrl": "https://www.genrank.com/ko-kr/c/services-auto-wash",
+      "entityTotal": 64,
+      "answeredModels": 6,
+      "panelSize": 6,
+      "window": {
+        "from": "2026-11-29",
+        "to": "2026-12-20"
+      },
+      "places": [
+        {
+          "cardNo": 1,
+          "id": "58584d4e-b474-4206-b00f-598ed0fec7df",
+          "slug": "오토스테이-평택안중점-gg-pyeongtaek",
+          "name": "오토스테이 평택안중점",
+          "aiCount": 1,
+          "aiOutOf": 6,
+          "aiModels": [
+            {
+              "modelId": "serpapi/naver-ai-overview",
+              "label": "네이버 AI 브리핑",
+              "mentions": 4,
+              "meanRank": 1.25
+            }
+          ],
+          "mentions": 4,
+          "citations": [
+            {
+              "domain": "blog.naver.com",
+              "count": 5
+            }
+          ],
+          "citedAnswers": 1,
+          "weekly": {
+            "available": true,
+            "latestWeek": "2026-12-20",
+            "prevWeek": "2026-12-13",
+            "latestAi": 1,
+            "prevAi": 1,
+            "delta": 0,
+            "summary": "지난주와 같은 1개 AI가 이번 주에도 언급"
+          },
+          "entityUrl": "https://www.genrank.com/ko-kr/e/%EC%98%A4%ED%86%A0%EC%8A%A4%ED%85%8C%EC%9D%B4-%ED%8F%89%ED%83%9D%EC%95%88%EC%A4%91%EC%A0%90-gg-pyeongtaek",
+          "localUrl": "/r/gg-pyeongtaek/services-auto-wash/%EC%98%A4%ED%86%A0%EC%8A%A4%ED%85%8C%EC%9D%B4-%ED%8F%89%ED%83%9D%EC%95%88%EC%A4%91%EC%A0%90-gg-pyeongtaek"
+        },
+        {
+          "cardNo": 2,
+          "id": "0db67fc4-3c9f-41ed-a83f-fb8b9241bd0c",
+          "slug": "디케이워시-고덕점-gg-pyeongtaek",
+          "name": "디케이워시 고덕점",
+          "aiCount": 4,
+          "aiOutOf": 6,
+          "aiModels": [
+            {
+              "modelId": "google/gemini-3.5-flash-lite",
+              "label": "Gemini",
+              "mentions": 3,
+              "meanRank": 2.33
+            },
+            {
+              "modelId": "serpapi/naver-ai-overview",
+              "label": "네이버 AI 브리핑",
+              "mentions": 2,
+              "meanRank": 2
+            },
+            {
+              "modelId": "serpapi/google-ai-overview",
+              "label": "구글 AI 개요",
+              "mentions": 1,
+              "meanRank": 1
+            },
+            {
+              "modelId": "serpapi/naver-ai-mode",
+              "label": "네이버 AI탭",
+              "mentions": 1,
+              "meanRank": 9
+            }
+          ],
+          "mentions": 7,
+          "citations": [],
+          "citedAnswers": 0,
+          "weekly": {
+            "available": true,
+            "latestWeek": "2026-12-20",
+            "prevWeek": "2026-12-13",
+            "latestAi": 0,
+            "prevAi": 3,
+            "delta": -3,
+            "summary": "이번 주 응답에선 안 보여요 · 지난주 3개 AI가 언급"
+          },
+          "entityUrl": "https://www.genrank.com/ko-kr/e/%EB%94%94%EC%BC%80%EC%9D%B4%EC%9B%8C%EC%8B%9C-%EA%B3%A0%EB%8D%95%EC%A0%90-gg-pyeongtaek",
+          "localUrl": "/r/gg-pyeongtaek/services-auto-wash/%EB%94%94%EC%BC%80%EC%9D%B4%EC%9B%8C%EC%8B%9C-%EA%B3%A0%EB%8D%95%EC%A0%90-gg-pyeongtaek"
+        },
+        {
+          "cardNo": 3,
+          "id": "3fcc3562-ab5c-43fe-9361-2a48887805f3",
+          "slug": "워시랩-포승평택항점-gg-pyeongtaek",
+          "name": "워시랩 포승평택항점",
+          "aiCount": 3,
+          "aiOutOf": 6,
+          "aiModels": [
+            {
+              "modelId": "serpapi/google-ai-overview",
+              "label": "구글 AI 개요",
+              "mentions": 3,
+              "meanRank": 2
+            },
+            {
+              "modelId": "google/gemini-3.5-flash-lite",
+              "label": "Gemini",
+              "mentions": 3,
+              "meanRank": 3.33
+            },
+            {
+              "modelId": "serpapi/naver-ai-mode",
+              "label": "네이버 AI탭",
+              "mentions": 3,
+              "meanRank": 4
+            }
+          ],
+          "mentions": 9,
+          "citations": [
+            {
+              "domain": "pf.kakao.com",
+              "count": 3
+            },
+            {
+              "domain": "youtube.com",
+              "count": 2
+            },
+            {
+              "domain": "agamong.tistory.com",
+              "count": 1
+            }
+          ],
+          "citedAnswers": 2,
+          "weekly": {
+            "available": true,
+            "latestWeek": "2026-12-20",
+            "prevWeek": "2026-12-13",
+            "latestAi": 2,
+            "prevAi": 1,
+            "delta": 1,
+            "summary": "지난주 1개 → 이번 주 2개 AI 언급 (▲1)"
+          },
+          "entityUrl": "https://www.genrank.com/ko-kr/e/%EC%9B%8C%EC%8B%9C%EB%9E%A9-%ED%8F%AC%EC%8A%B9%ED%8F%89%ED%83%9D%ED%95%AD%EC%A0%90-gg-pyeongtaek",
+          "localUrl": "/r/gg-pyeongtaek/services-auto-wash/%EC%9B%8C%EC%8B%9C%EB%9E%A9-%ED%8F%AC%EC%8A%B9%ED%8F%89%ED%83%9D%ED%95%AD%EC%A0%90-gg-pyeongtaek"
+        }
+      ]
+    }
+  ],
+  "missing": []
+}
