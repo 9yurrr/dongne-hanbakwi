@@ -7,7 +7,7 @@ export function PlaceTicket({ category, place }: { category: Category; place: Pl
   const maps = mapSearchUrls(place.name);
   const href = placePath(category, place);
   return (
-    <article className="ticket">
+    <article className="ticket" data-place={place.slug}>
       <div className="ticket-no" aria-hidden="true">
         <span>{place.cardNo}</span>
       </div>
@@ -40,6 +40,18 @@ export function PlaceTicket({ category, place }: { category: Category; place: Pl
           </a>
           <a className="btn btn-small" href={maps.kakao} target="_blank" rel="noreferrer">
             카카오맵
+          </a>
+        </div>
+        <div className="ticket-genrank" aria-label="이 카드의 GenRank.com 출처 링크">
+          <span className="ticket-genrank-label">GenRank.com에서 이 자료 보기</span>
+          <a href={place.entityUrl} target="_blank" rel="noreferrer">
+            이 가게 ↗
+          </a>
+          <a href={category.genrankUrl} target="_blank" rel="noreferrer">
+            평택 {category.short} 순위 ↗
+          </a>
+          <a href={category.question.url} target="_blank" rel="noreferrer">
+            질문 「{category.question.text}」 ↗
           </a>
         </div>
       </div>

@@ -8,6 +8,8 @@
     "dev": "next dev",
     "build": "next build",
     "preview": "python3 -m http.server 4173 --directory out",
+    "serve:local": "node tests/local_server.mjs",
+    "og": "python3 scripts/generate-og.py",
     "fetch:data": "node scripts/fetch-region.mjs"
   },
   "dependencies": {

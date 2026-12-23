@@ -5,6 +5,7 @@ export const STORAGE_KEYS = {
   stamps: 'dongne-hanbakwi.v1.stamps',
   completions: 'dongne-hanbakwi.v1.completions',
   lastCompletion: 'dongne-hanbakwi.v1.lastCompletion',
+  lastSeenEdition: 'dongne-hanbakwi.v1.lastSeenEdition',
 } as const;
 
 export interface Stamp {

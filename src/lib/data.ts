@@ -53,3 +53,16 @@ export function placePath(category: Category, place: Place): string {
 export function categoryPath(category: Category): string {
   return `/r/${REGION_SLUG}/${category.key}/`;
 }
+
+/** 'YYYY-MM-DD' 에 일수를 더한다 (UTC 달력 기준) */
+export function addDays(dateText: string, days: number): string {
+  const d = new Date(`${dateText}T00:00:00Z`);
+  if (Number.isNaN(d.getTime())) return dateText;
+  d.setUTCDate(d.getUTCDate() + days);
+  return d.toISOString().slice(0, 10);
+}
+
+/** 다음 측정 주(에디션) 날짜 — 현재 에디션 + 7일 (일요일 측정 주) */
+export function nextEditionOf(edition: string): string {
+  return addDays(edition, 7);
+}

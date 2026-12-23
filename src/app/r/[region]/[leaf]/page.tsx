@@ -26,6 +26,7 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
   const top = category.places[0];
   const title = `평택 ${category.short} AI 추천 — GenRank.com ${snapshot.meta.edition} 에디션`;
   const description = `평택 ${category.name}: AI ${category.panelSize}곳 중 이름을 부른 가게 상위 3곳${top ? ` — ${top.name} 외` : ''}. 질문 “${category.question.text}” · 측정 주 ${snapshot.meta.edition} · 출처: GenRank.com`;
+  const ogImage = `/og/category/${category.key}.png`;
   return {
     title,
     description,
@@ -35,7 +36,20 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
       title: `${title} | 동네 한 바퀴`,
       description,
       url: categoryPath(category),
-      images: ['/og.png'],
+      images: [
+        {
+          url: ogImage,
+          width: 1200,
+          height: 630,
+          alt: `평택 ${category.short} AI 추천 상위 3곳 — ${snapshot.meta.edition} 에디션 (출처: GenRank.com)`,
+        },
+      ],
+    },
+    twitter: {
+      card: 'summary_large_image',
+      title: `${title} | 동네 한 바퀴`,
+      description,
+      images: [ogImage],
     },
   };
 }

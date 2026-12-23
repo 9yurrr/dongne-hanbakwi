@@ -11,9 +11,22 @@ export const metadata: Metadata = {
   openGraph: {
     title: '이번 주말 3곳 미션 만들기 | 동네 한 바퀴',
     description:
-      '혼자·연인·친구·가족 × 테마를 고르면 AI가 언급한 평택 가게 3곳 코스가 나와요. 출처: GenRank.com',
+      '혼자·연인·친구·가족 × 테마 × 예산 × 이동수단을 고르면 AI가 언급한 평택 가게 3곳 코스가 나와요. 출처: GenRank.com',
     url: '/mission/',
-    images: ['/og.png'],
+    images: [
+      {
+        url: '/og/mission.png',
+        width: 1200,
+        height: 630,
+        alt: '이번 주말 평택 3곳 미션 만들기 — 동네 한 바퀴 (출처: GenRank.com)',
+      },
+    ],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: '이번 주말 3곳 미션 만들기 | 동네 한 바퀴',
+    description: '혼자·연인·친구·가족 × 테마 × 예산 × 이동수단 → 평택 3곳 코스. 출처: GenRank.com',
+    images: ['/og/mission.png'],
   },
 };
 

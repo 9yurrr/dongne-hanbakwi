@@ -44,12 +44,32 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
   const { category, place } = found;
   const title = `${place.name} — 평택 ${category.short}, AI ${place.aiOutOf}곳 중 ${place.aiCount}곳이 언급`;
   const description = `${place.name} (평택 ${category.name}). ${place.weekly.summary}. 최근 4주 창 AI ${place.aiOutOf}곳 중 ${place.aiCount}곳이 답변에서 이름을 불렀어요. 측정 주 ${snapshot.meta.edition} · 출처: GenRank.com`;
+  const canonical = `/r/${REGION_SLUG}/${category.key}/${encodeURIComponent(place.slug)}/`;
+  const ogImage = `/og/place/${category.key}/${place.cardNo}.png`;
   return {
     title,
     description,
-    alternates: { canonical: `/r/${REGION_SLUG}/${category.key}/${encodeURIComponent(place.slug)}/` },
+    alternates: { canonical },
     robots: category.published ? { index: true, follow: true } : { index: false, follow: true },
-    openGraph: { title: `${title} | 동네 한 바퀴`, description, images: ['/og.png'] },
+    openGraph: {
+      title: `${title} | 동네 한 바퀴`,
+      description,
+      url: canonical,
+      images: [
+        {
+          url: ogImage,
+          width: 1200,
+          height: 630,
+          alt: `${place.name} — 평택 ${category.short}, AI ${place.aiOutOf}곳 중 ${place.aiCount}곳 언급 (출처: GenRank.com)`,
+        },
+      ],
+    },
+    twitter: {
+      card: 'summary_large_image',
+      title: `${title} | 동네 한 바퀴`,
+      description,
+      images: [ogImage],
+    },
   };
 }
 

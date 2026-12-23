@@ -1,0 +1,30 @@
+# Netlify 설정 — 정적 사이트(out/) + 서버 함수(netlify/functions/genrank.mjs → /api/genrank)
+#
+# · next build 는 정적 내보내기(output: 'export')로 out/ 에 생성한다.
+# · netlify/functions/genrank.mjs 는 Netlify Functions v2 로, config.path = "/api/genrank" 에서
+#   GenRank API v2(https://www.genrank.com/api/v2)를 서버에서 실시간 호출한다.
+#   (API 키는 Netlify 환경변수 GENRANK_API_KEY 로만 읽는다 — 저장소·응답에 없음)
+# · 키가 없거나 API가 느리거나 오류를 내면 저장된 스냅샷 data/pyeongtaek.json 으로 폴백한다.
+
+[build]
+  publish = "out"
+  functions = "netlify/functions"
+
+[functions]
+  node_bundler = "esbuild"
+
+[[headers]]
+  for = "/api/genrank"
+  [headers.values]
+    Cache-Control = "no-store"
+    X-Content-Type-Options = "nosniff"
+
+[[headers]]
+  for = "/og/*"
+  [headers.values]
+    Cache-Control = "public, max-age=86400"
+
+[[headers]]
+  for = "/og.png"
+  [headers.values]
+    Cache-Control = "public, max-age=86400"

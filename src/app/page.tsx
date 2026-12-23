@@ -1,17 +1,59 @@
 import Link from 'next/link';
 import type { Metadata } from 'next';
-import { categoriesInGroup, categoryPath, snapshot } from '@/lib/data';
+import { CategoryLedger, type LedgerItem } from '@/components/CategoryLedger';
+import { InsightCards } from '@/components/InsightCards';
+import { LiveApiBadge } from '@/components/LiveApiBadge';
+import { WeeklyMovers } from '@/components/WeeklyMovers';
+import { WeeklyRevisit } from '@/components/WeeklyRevisit';
+import { categoryPath, nextEditionOf, snapshot } from '@/lib/data';
+import { buildInsights, buildWeeklyMovers } from '@/lib/insights';
 
 export const metadata: Metadata = {
   title: '동네 한 바퀴 — 평택 AI 추천 원정대 | GenRank.com 2026-12-20 에디션',
   description:
-    '평택에서 AI 6곳이 이번 주 이름을 언급한 가게를, 주말 3곳 미션으로 돌아보는 웹앱. 카페·맛집·미용실·헬스장 등 23개 업종, 미션 카드 69장. 출처: GenRank.com 2026-12-20 에디션.',
+    '평택에서 AI 6곳이 이번 주 이름을 언급한 가게를 주말 3곳 미션으로 돌아보는 웹앱. 이번 주 의외의 사실·지난 주 대비 변동·23개 업종·미션 카드 69장. 출처: GenRank.com 2026-12-20 에디션.',
   alternates: { canonical: '/' },
+  openGraph: {
+    title: '동네 한 바퀴 — 평택 AI 추천 원정대',
+    description:
+      'AI 6곳이 이번 주 평택에서 이름을 언급한 가게를 주말 3곳 미션으로. 이번 주 발견한 의외의 사실과 지난 주 대비 변동까지. 출처: GenRank.com 2026-12-20 에디션.',
+    url: '/',
+    images: [
+      {
+        url: '/og.png',
+        width: 1200,
+        height: 630,
+        alt: '동네 한 바퀴 — 평택 AI 추천 원정대 (GenRank.com 2026-12-20 에디션)',
+      },
+    ],
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: '동네 한 바퀴 — 평택 AI 추천 원정대',
+    description: 'AI 6곳이 이번 주 평택에서 이름을 언급한 가게를 주말 3곳 미션으로. 출처: GenRank.com',
+    images: ['/og.png'],
+  },
 };
 
 export default function HomePage() {
   const { meta } = snapshot;
   const totalCards = snapshot.categories.reduce((acc, c) => acc + c.places.length, 0);
+  const insights = buildInsights(snapshot);
+  const movers = buildWeeklyMovers(snapshot);
+  const nextEdition = nextEditionOf(meta.edition);
+
+  const ledgerItems: LedgerItem[] = snapshot.categories.map((c) => ({
+    key: c.key,
+    name: c.name,
+    short: c.short,
+    group: c.group,
+    published: c.published,
+    topName: c.places[0]?.name ?? null,
+    topAiCount: c.places[0]?.aiCount,
+    topAiOut: c.places[0]?.aiOutOf,
+    href: categoryPath(c),
+    genrankUrl: c.genrankUrl,
+  }));
 
   return (
     <>
@@ -45,6 +87,7 @@ export default function HomePage() {
                 내 도장 보기
               </Link>
             </div>
+            <LiveApiBadge edition={meta.edition} />
             <dl className="hero-facts">
               <div>
                 <dt>누가</dt>
@@ -59,6 +102,13 @@ export default function HomePage() {
                 <dd>검색으로 고르던 시간을, 3곳 코스 한 장으로</dd>
               </div>
             </dl>
+            <p className="hero-jump">
+              <a href="#insights">이번 주 발견한 의외의 사실 ↓</a>
+              <span aria-hidden="true">·</span>
+              <a href="#weekly-movers">지난 주 대비 변동 ↓</a>
+              <span aria-hidden="true">·</span>
+              <a href="#revisit">다음 에디션 D-day ↓</a>
+            </p>
           </div>
 
           <aside className="notebook" aria-label="이번 주 수첩 요약">
@@ -91,6 +141,19 @@ export default function HomePage() {
         </div>
       </section>
 
+      <InsightCards
+        cards={insights}
+        edition={meta.edition}
+        prevWeek={movers.prevWeek}
+        windowFrom={meta.window?.from}
+        windowTo={meta.window?.to}
+        panelSize={meta.panel.length}
+      />
+
+      <WeeklyMovers movers={movers} edition={meta.edition} />
+
+      <WeeklyRevisit edition={meta.edition} nextEdition={nextEdition} editionLabel={meta.editionLabel} />
+
       <section className="section howto">
         <div className="wrap">
           <p className="section-kicker">쓰는 법</p>
@@ -100,7 +163,10 @@ export default function HomePage() {
               <span className="howto-no">01</span>
               <div>
                 <h3>누구와, 어떤 하루인지 고르기</h3>
-                <p>혼자·연인·친구·가족 중 하나와 테마를 고르면, AI가 언급한 가게 3곳으로 코스가 짜여요.</p>
+                <p>
+                  혼자·연인·친구·가족, 테마와 함께 예산(가볍게/든든하게)·이동수단(걸어서/차로)까지 고르면 AI가 언급한
+                  가게 3곳으로 코스가 짜여요. 같은 조건이라도 &lsquo;다시 뽑기&rsquo;로 다른 곳을 만날 수 있어요.
+                </p>
               </div>
             </li>
             <li>
@@ -127,49 +193,10 @@ export default function HomePage() {
           <h2 className="section-title">평택 23개 업종, AI가 이번 주 이름을 부른 곳</h2>
           <p className="section-lede">
             업종을 누르면 이번 주 미션 카드 3장이 열립니다. 카드를 넘기면 각 가게를 언급한 AI 서비스,
-            지난주와 달라진 점, 함께 인용된 출처를 볼 수 있어요.
+            지난주와 달라진 점, 함께 인용된 출처, 그리고 그 자료가 나온 GenRank.com 페이지로 가는 링크를 볼 수 있어요.
           </p>
 
-          <div className="ledger-groups">
-            {meta.groups.map((group, gi) => {
-              const cats = categoriesInGroup(group.id);
-              if (cats.length === 0) return null;
-              return (
-                <section className="ledger-group" key={group.id} aria-labelledby={`group-${group.id}`}>
-                  <header className="ledger-head">
-                    <span className="ledger-part">Part {String(gi + 1).padStart(2, '0')}</span>
-                    <h3 id={`group-${group.id}`}>{group.name}</h3>
-                    <p>{group.line}</p>
-                  </header>
-                  <ul className="ledger">
-                    {cats.map((c) => {
-                      const top = c.places[0];
-                      return (
-                        <li key={c.key}>
-                          <Link href={categoryPath(c)} className="ledger-row">
-                            <span className="ledger-cat">
-                              {c.short}
-                              {!c.published ? <span className="tag tag-temp">임시 집계</span> : null}
-                            </span>
-                            <span className="ledger-leader" aria-hidden="true" />
-                            <span className="ledger-top">{top ? top.name : '준비 중'}</span>
-                            {top ? (
-                              <span className="ledger-ai" aria-label={`AI ${top.aiOutOf}곳 중 ${top.aiCount}곳 언급`}>
-                                AI {top.aiCount}/{top.aiOutOf}
-                              </span>
-                            ) : null}
-                            <span className="ledger-arrow" aria-hidden="true">
-                              →
-                            </span>
-                          </Link>
-                        </li>
-                      );
-                    })}
-                  </ul>
-                </section>
-              );
-            })}
-          </div>
+          <CategoryLedger groups={meta.groups} items={ledgerItems} />
 
           <div className="section-cta">
             <Link href="/mission/" className="btn btn-primary btn-lg">
@@ -193,12 +220,18 @@ export default function HomePage() {
               미션 카드로 보여 줍니다.
             </p>
             <p>
+              미션을 만들 때는 서버 함수 <code>/api/genrank</code>가 GenRank API v2를 실시간으로 불러 그 응답으로
+              코스를 계산하고, API가 느리거나 응답하지 않으면 저장된 스냅샷(<code>data/pyeongtaek.json</code>)으로
+              안전하게 폴백합니다. 어느 쪽으로 계산됐는지 화면에{' '}
+              <code>실시간 연결</code> / <code>스냅샷 모드</code>로 표시돼요.
+            </p>
+            <p>
               이 화면의 순서는 공개된 응답을 자체 집계한 것이고, 화면의 숫자는 “AI 6곳 중 몇 곳이 이름을 불렀는가”예요.
-              품질이나 판매 순위가 아니며, 공식 순위는 업종 페이지에서 이어지는 GenRank.com에서 확인할 수 있습니다.
+              품질이나 판매 순위가 아니며, 공식 순위는 업종 페이지와 카드에서 이어지는 GenRank.com에서 확인할 수 있습니다.
             </p>
             <ul className="about-points">
               <li>
-                <span>지역</span> 평택시 23개 업종 · {meta.edition} 에디션 (측정 주)
+                <span>지역</span> 평택시 23개 업종 · {meta.edition} 에디션 (측정 주) · 다음 에디션 {nextEdition}
               </li>
               <li>
                 <span>AI별 차이</span> 가게마다 “이 가게를 언급한 AI” 배지
