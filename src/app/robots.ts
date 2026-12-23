@@ -5,6 +5,6 @@ export const dynamic = 'force-static';
 export default function robots(): MetadataRoute.Robots {
   return {
     rules: [{ userAgent: '*', allow: '/', disallow: ['/stamps/', '/card/'] }],
-    sitemap: 'https://dongne-hanbakwi.vercel.app/sitemap.xml',
+    sitemap: 'https://dongne-hanbakwi-pyeongtaek.netlify.app/sitemap.xml',
   };
 }

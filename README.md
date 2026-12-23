@@ -2,6 +2,8 @@
 
 평택에 사는 사람이 금요일 밤 "주말에 동네에서 뭐 하지?" 고민될 때 여는, **AI 6곳이 이번 주 이름을 언급한 가게를 주말 3곳 미션으로 보여 주는 웹앱**입니다. 데이터 출처는 [GenRank.com](https://www.genrank.com/ko-kr) (2026-12-20 에디션).
 
+> **공개 주소: https://dongne-hanbakwi-pyeongtaek.netlify.app/** (Netlify 무료 정적 호스팅, 2026-12-23 배포)
+
 > ⭐ 이 앱이 유용하면 스타로 남겨 주세요.
 
 ![홈 화면](docs/screenshots/01-홈-모바일.png)
@@ -123,3 +125,4 @@ dongne-hanbakwi/
 ## 변경 기록
 
 - **2026-12-21 · v0.1 (MVP)** — GenRank API v2 평택 스냅샷(23개 업종, 49콜) 생성. 홈·업종·가게 상세·미션 생성기·방문 도장·완주 카드(Canvas PNG)·공유 링크·정적 메타·사이트맵·robots 구현. E2E 41항목 통과.
+- **2026-12-23 · v0.1 배포** — `https://dongne-hanbakwi-pyeongtaek.netlify.app/` 공개 배포(Netlify 정적 호스팅, 정적 출력 `out/` 그대로 업로드). `SITE_URL`(메타·canonical·og:image·sitemap·robots)을 배포 주소로 갱신. 배포 URL 대상 E2E 41/41 통과 · 콘솔 오류 0건 · API 키 노출 0건.

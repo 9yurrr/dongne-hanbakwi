@@ -16,3 +16,7 @@ data/raw/
 # local / OS
 .DS_Store
 *.log
+
+# Netlify CLI deploy artifacts
+.netlify/
+dongne-hanbakwi-deploy.zip

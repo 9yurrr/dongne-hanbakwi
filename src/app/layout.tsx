@@ -4,7 +4,7 @@ import { SiteHeader } from '@/components/SiteHeader';
 import { SiteFooter } from '@/components/SiteFooter';
 import { snapshot } from '@/lib/data';
 
-const SITE_URL = 'https://dongne-hanbakwi.vercel.app';
+const SITE_URL = 'https://dongne-hanbakwi-pyeongtaek.netlify.app';
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),

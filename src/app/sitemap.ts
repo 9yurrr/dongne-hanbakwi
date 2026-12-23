@@ -3,7 +3,7 @@ import { REGION_SLUG, snapshot } from '@/lib/data';
 
 export const dynamic = 'force-static';
 
-const BASE = 'https://dongne-hanbakwi.vercel.app';
+const BASE = 'https://dongne-hanbakwi-pyeongtaek.netlify.app';
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const lastModified = new Date();
